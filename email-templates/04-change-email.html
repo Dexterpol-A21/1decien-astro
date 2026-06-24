@@ -1,0 +1,64 @@
+<!--
+  PLANTILLA: Cambio de Email (Confirmación)
+  SUBJECT: Confirma tu nuevo email - 1decien
+  VARIABLE: {{ .ConfirmationURL }}
+-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; padding: 0; background-color: #1d1d1b; font-family: Arial, Helvetica, sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #1d1d1b; padding: 40px 20px;">
+    <tr>
+      <td align="center">
+        <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 480px; background: linear-gradient(145deg, #2a2a28 0%, #232321 100%); border-radius: 20px; overflow: hidden; border: 1px solid #3a3a38;">
+          
+          <tr>
+            <td align="center" style="padding: 35px 40px 20px; background: linear-gradient(180deg, rgba(0,216,195,0.08) 0%, transparent 100%);">
+              <img src="https://1decien.com/Logo/Logo-horizontal_1.png" alt="1decien" style="height: 45px; width: auto; display: block;">
+            </td>
+          </tr>
+          
+          <tr>
+            <td style="padding: 15px 40px 35px;">
+              <h1 style="color: #ffffff; font-size: 22px; font-weight: bold; margin: 0 0 12px; text-align: center;">
+                Confirma tu Nuevo Email
+              </h1>
+              <p style="color: #bcbcbc; font-size: 15px; line-height: 1.6; margin: 0 0 28px; text-align: center;">
+                Has solicitado cambiar el email de tu cuenta. Haz clic en el botón para confirmar tu nueva dirección.
+              </p>
+              
+              <table width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td align="center">
+                    <a href="{{ .ConfirmationURL }}" style="display: inline-block; background: linear-gradient(135deg, #00d8c3 0%, #00c4b0 100%); color: #1d1d1b; font-size: 14px; font-weight: bold; text-decoration: none; padding: 14px 45px; border-radius: 50px; text-transform: uppercase; letter-spacing: 1.5px;">
+                      Confirmar nuevo email
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <tr>
+            <td style="padding: 25px 40px; border-top: 1px solid #3a3a38; background-color: rgba(0,0,0,0.2);">
+              <p style="color: #e74c3c; font-size: 12px; line-height: 1.5; margin: 0 0 8px; text-align: center; font-weight: bold;">
+                ⚠️ ¿No solicitaste este cambio?
+              </p>
+              <p style="color: #666666; font-size: 12px; line-height: 1.5; margin: 0; text-align: center;">
+                Si no realizaste esta solicitud, ignora este correo. Tu email actual permanecerá sin cambios.
+              </p>
+              <p style="color: #555555; font-size: 11px; margin: 12px 0 0; text-align: center;">
+                © 2025 1decien. Todos los derechos reservados.
+              </p>
+            </td>
+          </tr>
+          
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,621 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.jsx';
+import Footer from '../components/Footer.jsx';
+import FAQAndCTA from '../components/FAQAndCTA.jsx';
+import BottomNav from '../components/BottomNav.astro';
+import SEO from '../components/SEO.astro';
+
+const protocolFaqs = [
+    {
+        question: "¿Necesito equipo especial?",
+        answer: "No, el protocolo se basa en ejercicios de respiración, mentales y físicos que puedes realizar en casa sin equipo adicional."
+    },
+    {
+        question: "¿Qué pasa si fallo un día?",
+        answer: "El sistema está diseñado para ser flexible. Si fallas un día, simplemente retoma donde lo dejaste. La constancia es clave, pero la perfección no es necesaria."
+    },
+    {
+        question: "¿Es compatible con mi pareja?",
+        answer: "Absolutamente. De hecho, muchos ejercicios pueden integrarse en la intimidad, mejorando la conexión y la experiencia compartida."
+    }
+];
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <SEO 
+        title="Protocolo de 6 Semanas - Reprograma tu Control | 1decien"
+        description="Sistema neurofisiológico de 6 semanas: ejercicios, respiración y suplementación. Reprograma tu respuesta sexual con ciencia. Descubre tu paquete ideal."
+    />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header / Top Navbar -->
+        <Header client:load />
+
+        <!-- Main Content -->
+        <main class="protocol-page">
+            <!-- Decorative Background Image (Optional, reusing hero decoration for consistency) -->
+            
+
+            <!-- Protocol Section -->
+            <section class="protocol-section" style="padding-top: 120px;">
+                <div class="container-padding">
+                    <div class="protocol-hero">
+                        <div class="mobile-logo-wrapper">
+                            <img src="/Logo/Logo principal.svg" alt="1decien Logo" />
+                        </div>
+                        <h1 class="page-title">EL PROTOCOLO <span class="highlight">1DECIEN</span></h1>
+                        <p class="protocol-subtitle">Un sistema neurofisiológico de 6 semanas para reprogramar tu respuesta sexual. Sin magia, solo ciencia conductual.</p>
+                    </div>
+
+                    <div class="timeline">
+                        <!-- Phase 1 -->
+                        <div class="timeline-item left week-1">
+                            <div class="timeline-marker">1</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 1</span>
+                                <h3>El Despertar Neurofisiológico</h3>
+                                <h4 class="concept">"Apagar la alarma"</h4>
+                                <p>Rompemos el ciclo de ansiedad y cortisol mediante la regulación del nervio vago y técnicas de respiración (4-6-8). Aprendes a observar tu cuerpo sin juzgarlo.</p>
+                            </div>
+                        </div>
+
+                        <!-- Phase 2 -->
+                        <div class="timeline-item right week-2">
+                            <div class="timeline-marker">2</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 2</span>
+                                <h3>El Mapa del Placer</h3>
+                                <h4 class="concept">"Reconquista sensorial"</h4>
+                                <p>Expandimos la sensibilidad más allá de lo genital. Identificamos tus "Zonas de Placer Inesperado" y eliminamos la amnesia sensorial para conectar con el cuerpo entero.</p>
+                            </div>
+                        </div>
+
+                        <!-- Phase 3 -->
+                        <div class="timeline-item left week-3">
+                            <div class="timeline-marker">3</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 3</span>
+                                <h3>El Filtro del Arousal</h3>
+                                <h4 class="concept">"Surfear la ola"</h4>
+                                <p>Instalación del "Semáforo Sexual". Aprendes a identificar tu punto de no retorno (70-80% de excitación) y usas la Pausa Consciente para dominar la intensidad.</p>
+                            </div>
+                        </div>
+
+                        <!-- Phase 4 -->
+                        <div class="timeline-item right week-4">
+                            <div class="timeline-marker">4</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 4</span>
+                                <h3>El Arquitecto de Realidades</h3>
+                                <h4 class="concept">"Reescribir el guion"</h4>
+                                <p>Identificamos y desarmamos los "fantasmas" cognitivos (creencias limitantes como "soy un fracaso") que sabotean tu desempeño desde el subconsciente.</p>
+                            </div>
+                        </div>
+
+                        <!-- Phase 5 -->
+                        <div class="timeline-item left week-5">
+                            <div class="timeline-marker">5</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 5</span>
+                                <h3>El Sistema Autónomo</h3>
+                                <h4 class="concept">"Automatización de la calma"</h4>
+                                <p>Creamos tu "Ritual Sexual Personalizado" y un "Protocolo de Crisis" de 3 pasos. Tu cuerpo aprende a responder con seguridad automáticamente ante la presión.</p>
+                            </div>
+                        </div>
+
+                        <!-- Phase 6 -->
+                        <div class="timeline-item right week-6">
+                            <div class="timeline-marker">6</div>
+                            <div class="timeline-content glass">
+                                <span class="phase-tag">SEMANA 6</span>
+                                <h3>El Legado Sexual</h3>
+                                <h4 class="concept">"Maestría y Flow"</h4>
+                                <p>Integración total. Accedes al estado de flujo sexual ("La Zona") y diseñas tu plan de mantenimiento de por vida para que la transformación sea permanente.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="protocol-cta-wrapper">
+                        <a href="/comprar" class="protocol-btn">QUIERO EMPEZAR AHORA</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section">
+                <div class="container-padding">
+                    <div class="results-header">
+                        <h2 class="section-title">LA TRANSFORMACIÓN</h2>
+                        <p class="protocol-subtitle">No es solo durar más. Es cambiar tu relación con el placer.</p>
+                    </div>
+
+                    <div class="results-grid">
+                        <div class="result-card glass">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">timer_off</span>
+                            </div>
+                            <h3>Adiós al Reloj</h3>
+                            <p>Olvídate de contar minutos. Cuando dominas tu sistema nervioso, el tiempo deja de ser un factor de estrés y se convierte en un aliado.</p>
+                        </div>
+
+                        <div class="result-card glass">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">neurology</span>
+                            </div>
+                            <h3>Recableado Neural</h3>
+                            <p>Sustituimos los circuitos de ansiedad por circuitos de placer y calma. Tu cuerpo aprende una nueva normalidad automática.</p>
+                        </div>
+
+                        <div class="result-card glass">
+                            <div class="icon-box">
+                                <span class="material-symbols-outlined">partner_exchange</span>
+                            </div>
+                            <h3>Conexión Real</h3>
+                            <p>Al salir de tu cabeza y entrar en tu cuerpo, la conexión con tu pareja se vuelve profunda, auténtica y libre de juicios.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <style>
+                .results-section {
+                    padding: 6rem 0;
+                    position: relative;
+                }
+
+                .results-header {
+                    text-align: center;
+                    margin-bottom: 4rem;
+                    padding: 0 1rem;
+                }
+
+                .results-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                    gap: 2rem;
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 0 1rem;
+                }
+
+                .result-card {
+                    padding: 2.5rem;
+                    border-radius: 1.5rem;
+                    background: rgba(255, 255, 255, 0.02);
+                    border: 1px solid rgba(255, 255, 255, 0.05);
+                    transition: all 0.3s ease;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+
+                .result-card:hover {
+                    transform: translateY(-5px);
+                    background: rgba(255, 255, 255, 0.05);
+                    border-color: rgba(0, 216, 195, 0.3);
+                    box-shadow: 0 10px 30px -10px rgba(0, 216, 195, 0.15);
+                }
+
+                .result-card .icon-box {
+                    width: 64px;
+                    height: 64px;
+                    background: rgba(0, 216, 195, 0.1);
+                    border-radius: 1rem;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-bottom: 1.5rem;
+                    color: #00d8c3;
+                    transition: all 0.3s ease;
+                }
+
+                .result-card:hover .icon-box {
+                    background: #00d8c3;
+                    color: #000;
+                    transform: scale(1.1) rotate(5deg);
+                }
+
+                .result-card .icon-box span {
+                    font-size: 32px;
+                }
+
+                .result-card h3 {
+                    font-family: 'Montserrat', sans-serif;
+                    font-size: 1.5rem;
+                    margin-bottom: 1rem;
+                    color: #fff;
+                    font-weight: 700;
+                }
+
+                .result-card p {
+                    color: #aaa;
+                    line-height: 1.6;
+                    font-size: 1rem;
+                    margin: 0;
+                }
+
+                @media (max-width: 768px) {
+                    .results-section {
+                        padding: 4rem 0;
+                    }
+                    
+                    .result-card {
+                        padding: 2rem;
+                    }
+                }
+            </style>
+        </main>
+
+        <FAQAndCTA faqs={protocolFaqs} client:visible />
+
+        <!-- Footer -->
+        <Footer />
+
+        <!-- Bottom Navigation (Mobile) -->
+        <BottomNav />
+    </div>
+
+    <style>
+        /* Page Title - Unified Style */
+        .page-title {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-align: center;
+        }
+
+        .page-title .highlight {
+            background: linear-gradient(135deg, #00d8c3, #86efac);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Color Overrides for Weeks */
+        .week-1 { --theme-color: #00d8c3; }
+        .week-2 { --theme-color: #86efac; }
+        .week-3 { --theme-color: #fca5a5; }
+        .week-4 { --theme-color: #fcd34d; }
+        .week-5 { --theme-color: #a5b4fc; }
+        .week-6 { --theme-color: #d8b4fe; }
+
+        .timeline-item .timeline-marker {
+            border-color: var(--theme-color);
+            color: var(--theme-color);
+            box-shadow: 0 0 15px var(--theme-color);
+        }
+
+        .timeline-item .phase-tag {
+            color: var(--theme-color);
+            background: color-mix(in srgb, var(--theme-color), transparent 90%);
+            border: 1px solid color-mix(in srgb, var(--theme-color), transparent 70%);
+        }
+
+        .timeline-item .concept {
+            color: var(--theme-color);
+        }
+
+        .timeline-item .timeline-content:hover {
+            border-color: var(--theme-color);
+        }
+
+        /* Desktop Vertical Line Animation */
+        @media (min-width: 769px) {
+            /* Hide global line */
+            .timeline::before {
+                display: none;
+            }
+
+            .timeline-item {
+                position: relative;
+            }
+
+            /* Vertical connecting line - Base (Gray) */
+            .timeline-item::before {
+                content: '';
+                position: absolute;
+                top: 40px; /* Center of marker (20px top + 20px half-height) */
+                width: 2px;
+                height: var(--track-height, 100%); /* JS will calculate exact distance to next marker */
+                background: rgba(255, 255, 255, 0.1);
+                z-index: 0;
+            }
+
+            /* Vertical connecting line - Color Fill (Overlay) */
+            .timeline-item::after {
+                content: '';
+                position: absolute;
+                top: 40px;
+                width: 2px;
+                height: var(--line-progress, 0px);
+                background: var(--theme-color);
+                z-index: 1;
+                box-shadow: 0 0 15px var(--theme-color);
+                transition: height 0.1s linear;
+            }
+
+            /* Positioning for Left Items */
+            .timeline-item.left::before,
+            .timeline-item.left::after {
+                right: 0;
+                left: auto; /* Reset left */
+                transform: translateX(50%); /* Center on the edge */
+            }
+
+            /* Positioning for Right Items */
+            .timeline-item.right::before,
+            .timeline-item.right::after {
+                left: 0;
+                right: auto;
+                transform: translateX(-50%); /* Center on the edge */
+            }
+
+            .timeline-item:last-child::before,
+            .timeline-item:last-child::after {
+                display: none;
+            }
+        }
+
+        /* Protocol CTA Button */
+        .protocol-cta-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-top: 4rem;
+            width: 100%;
+            position: relative;
+            z-index: 10;
+        }
+
+        .protocol-btn {
+            background: #00d8c3;
+            color: #000;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 0 20px rgba(0, 216, 195, 0.4);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+        }
+
+        .protocol-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 0 40px rgba(0, 216, 195, 0.6);
+            background: #fff;
+            border-color: #00d8c3;
+        }
+
+        /* Mobile Horizontal Gallery */
+        @media (max-width: 768px) {
+            .protocol-section {
+                padding-top: 2vh !important;
+                padding-left: 0;
+                padding-right: 0;
+                overflow-x: hidden;
+            }
+
+            .protocol-hero {
+                padding: 0 5vw;
+            }
+
+            .timeline {
+                display: flex;
+                flex-direction: row;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                gap: 0;
+                padding: 2rem 5vw 4rem;
+                width: 100%;
+                margin: 0;
+                position: relative;
+                /* Hide scrollbar */
+                scrollbar-width: none; 
+                -ms-overflow-style: none;
+            }
+            
+            .timeline::-webkit-scrollbar {
+                display: none;
+            }
+
+            /* Hide global vertical line */
+            .timeline::before {
+                display: none;
+            }
+
+            .timeline-item {
+                flex: 0 0 85vw;
+                width: 85vw !important;
+                scroll-snap-align: center;
+                padding: 0 1rem !important;
+                margin-bottom: 0 !important;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                position: relative;
+            }
+
+            .timeline-marker {
+                position: relative;
+                left: auto;
+                top: auto;
+                margin-bottom: 1.5rem;
+                z-index: 2;
+                background: var(--color-bg-black);
+            }
+
+            /* Horizontal connecting line - Base (Gray) */
+            .timeline-item::before {
+                content: '';
+                position: absolute;
+                top: 20px; /* Center of 40px marker */
+                left: 0;
+                width: 100%;
+                height: 3px;
+                background: rgba(255, 255, 255, 0.1);
+                z-index: 0;
+            }
+
+            /* Horizontal connecting line - Color Fill (Overlay) */
+            .timeline-item::after {
+                content: '';
+                position: absolute;
+                top: 20px;
+                left: 0;
+                width: var(--line-progress, 0%);
+                height: 3px;
+                background: var(--theme-color);
+                z-index: 1;
+                transition: width 0.15s ease-out;
+                box-shadow: 0 0 8px var(--theme-color);
+            }
+
+            .timeline-item:first-child::before,
+            .timeline-item:first-child::after {
+                left: 50%;
+            }
+            
+            .timeline-item:first-child::before {
+                width: 50%;
+            }
+
+            .timeline-item:last-child::before {
+                width: 50%;
+            }
+
+            .timeline-content {
+                width: 100%;
+                min-height: 380px; /* Increased height for better spacing */
+                height: 100%; /* Force full height */
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start; /* Align content to top */
+                padding: 2.5rem 1.5rem; /* Add padding */
+                background: rgba(255, 255, 255, 0.03);
+                backdrop-filter: blur(10px);
+                gap: 0.5rem;
+            }
+
+            /* Align titles consistently */
+            .timeline-content h3 {
+                min-height: 3.5rem; /* Reserve space for 2 lines */
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 0.5rem;
+            }
+
+            .timeline-content .concept {
+                margin-bottom: 1rem;
+                min-height: 1.5rem;
+            }
+        }
+    </style>
+
+    <script is:inline>
+        document.addEventListener('DOMContentLoaded', function() {
+            var timeline = document.querySelector('.timeline');
+            if (!timeline) return;
+
+            var items = timeline.querySelectorAll('.timeline-item');
+            
+            function updateLineProgress() {
+                var isMobile = window.matchMedia('(max-width: 768px)').matches;
+
+                if (isMobile) {
+                    // Horizontal Logic
+                    var containerRect = timeline.getBoundingClientRect();
+                    var containerCenter = containerRect.left + containerRect.width / 2;
+
+                    items.forEach(function(item) {
+                        var itemRect = item.getBoundingClientRect();
+                        var itemLeft = itemRect.left;
+                        var itemRight = itemRect.right;
+                        var itemWidth = itemRect.width;
+
+                        var progress = 0;
+                        
+                        if (itemRight < containerCenter) {
+                            progress = 100;
+                        }
+                        else if (itemLeft > containerCenter) {
+                            progress = 0;
+                        }
+                        else {
+                            var distanceIntoItem = containerCenter - itemLeft;
+                            progress = (distanceIntoItem / itemWidth) * 100;
+                        }
+
+                        progress = Math.max(0, Math.min(100, progress));
+                        item.style.setProperty('--line-progress', progress + '%');
+                    });
+                } else {
+                    // Vertical Logic (Desktop)
+                    var viewportCenter = window.innerHeight / 2;
+
+                    items.forEach(function(item, index) {
+                        // Skip last item as it has no line to next
+                        if (index === items.length - 1) return;
+
+                        var nextItem = items[index + 1];
+                        var itemRect = item.getBoundingClientRect();
+                        var nextItemRect = nextItem.getBoundingClientRect();
+
+                        // Calculate centers of markers
+                        // Marker is top: 20px, height: 40px -> Center is top + 40px relative to item top
+                        var startPoint = itemRect.top + 40;
+                        var endPoint = nextItemRect.top + 40;
+                        var totalDist = endPoint - startPoint;
+
+                        // Set track height perfectly
+                        item.style.setProperty('--track-height', totalDist + 'px');
+
+                        var progressPx = 0;
+
+                        // If start point is below center, no fill yet
+                        if (startPoint > viewportCenter) {
+                            progressPx = 0;
+                        }
+                        // If end point is above center, full fill
+                        else if (endPoint < viewportCenter) {
+                            progressPx = totalDist;
+                        }
+                        // We are in between
+                        else {
+                            progressPx = viewportCenter - startPoint;
+                        }
+
+                        progressPx = Math.max(0, Math.min(totalDist, progressPx));
+                        item.style.setProperty('--line-progress', progressPx + 'px');
+                    });
+                }
+            }
+
+            // Listen to both scroll events (window for desktop, timeline for mobile)
+            window.addEventListener('scroll', updateLineProgress, { passive: true });
+            timeline.addEventListener('scroll', updateLineProgress, { passive: true });
+            
+            updateLineProgress();
+            
+            window.addEventListener('resize', updateLineProgress);
+        });
+    </script>
+</body>
+</html>

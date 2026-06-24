@@ -1,0 +1,42 @@
+<nav class="bottom-nav glass">
+    <div class="nav-links">
+        <a href="/" class="nav-item" aria-label="Home">
+            <span class="material-symbols-outlined">home</span>
+        </a>
+        <a href="/protocolos" class="nav-item" aria-label="Protocolos">
+            <span class="material-symbols-outlined">healing</span>
+        </a>
+        <a href="/comunidad" class="nav-item" aria-label="Comunidad">
+            <span class="material-symbols-outlined">groups</span>
+        </a>
+        <a href="/comprar" class="nav-item" aria-label="Comprar">
+            <span class="material-symbols-outlined">shopping_bag</span>
+        </a>
+        <a href="#" class="nav-item" id="mobile-profile-btn" aria-label="Perfil">
+            <span class="material-symbols-outlined">person</span>
+        </a>
+    </div>
+</nav>
+
+<script>
+    // Highlight active link based on current URL
+    const currentPath = window.location.pathname;
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    navItems.forEach(item => {
+        if (item.getAttribute('href') === currentPath) {
+            item.classList.add('active');
+        } else {
+            item.classList.remove('active');
+        }
+    });
+
+    // Profile button handler
+    const mobileProfileBtn = document.getElementById('mobile-profile-btn');
+    if (mobileProfileBtn) {
+        mobileProfileBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.dispatchEvent(new CustomEvent('open-user-modal'));
+        });
+    }
+</script>

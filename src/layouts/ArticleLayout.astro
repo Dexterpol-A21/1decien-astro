@@ -1,0 +1,165 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.jsx';
+import Footer from '../components/Footer.jsx';
+import BottomNav from '../components/BottomNav.astro';
+import SEO from '../components/SEO.astro';
+import JournalSidebar from '../components/JournalSidebar.jsx';
+
+const { title, subtitle, tag, readTime, date, color, seoTitle, seoDescription } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <SEO 
+        title={seoTitle || `${title} - 1decien Journal`}
+        description={seoDescription || subtitle}
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <slot name="head" />
+</head>
+<body>
+
+    <div class="container">
+        <Header client:load />
+
+        <main class="article-layout">
+            
+            <!-- Article Hero -->
+            <section class="article-hero">
+                <div class="container-padding hero-content">
+            <a href="/comunidad#journal" class="back-link">
+                <span class="material-symbols-outlined">arrow_back</span>
+                Volver al Journal
+            </a>                    <div class="article-meta">
+                        <span class="article-tag" style={`--tag-color: ${color}`}>{tag}</span>
+                        <span class="article-date">{date}</span>
+                        <span class="article-read-time">
+                            <span class="material-symbols-outlined">schedule</span>
+                            {readTime}
+                        </span>
+                    </div>
+                    
+                    <h1>{title}</h1>
+                    {subtitle && <p class="article-subtitle">{subtitle}</p>}
+                </div>
+            </section>
+
+            <div class="container-padding content-grid">
+                <!-- Main Content -->
+                <article class="article-content">
+                    <slot />
+                </article>
+
+                <!-- Sidebar -->
+                <JournalSidebar currentTitle={title} client:visible />
+            </div>
+
+        </main>
+
+        <Footer />
+        <BottomNav />
+    </div>
+
+    <style>
+        .article-layout {
+            padding-bottom: 4rem;
+        }
+
+        /* Hero */
+        .article-hero {
+            padding: 120px 0 3rem;
+            background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, transparent 100%);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            margin-bottom: 3rem;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-text-gray);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--color-cyan);
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .article-tag {
+            padding: 0.3rem 0.8rem;
+            background: color-mix(in srgb, var(--tag-color, #00d8c3) 15%, transparent);
+            border: 1px solid color-mix(in srgb, var(--tag-color, #00d8c3) 30%, transparent);
+            border-radius: 50px;
+            color: var(--tag-color, #00d8c3);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .article-date,
+        .article-read-time {
+            color: var(--color-text-gray);
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .article-hero h1 {
+            font-family: var(--font-titles);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            max-width: 900px;
+            color: #fff;
+        }
+
+        .article-subtitle {
+            font-size: 1.2rem;
+            color: var(--color-text-gray);
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        /* Grid Layout */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Article Content */
+        .article-content {
+            min-width: 0; /* Prevent overflow */
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+        }
+    </style>
+</body>
+</html>

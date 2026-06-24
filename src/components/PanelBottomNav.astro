@@ -1,0 +1,93 @@
+<nav class="bottom-nav glass">
+    <div class="nav-links">
+        <a href="#" class="nav-item active" data-target="section-resumen" aria-label="Resumen">
+            <span class="material-symbols-outlined">dashboard</span>
+        </a>
+        <a href="#" class="nav-item" data-target="section-pedidos" aria-label="Pedidos">
+            <span class="material-symbols-outlined">inventory_2</span>
+        </a>
+        <a href="#" class="nav-item" data-target="section-protocolo" aria-label="Protocolo">
+            <span class="material-symbols-outlined">school</span>
+        </a>
+        <a href="#" class="nav-item" data-target="section-configuracion" aria-label="Configuración">
+            <span class="material-symbols-outlined">settings</span>
+        </a>
+        <a href="/" class="nav-item" aria-label="Salir">
+            <span class="material-symbols-outlined">logout</span>
+        </a>
+    </div>
+</nav>
+
+<style>
+    .bottom-nav {
+        display: none;
+    }
+
+    @media (max-width: 900px) {
+        .bottom-nav {
+            display: block;
+        }
+    }
+</style>
+
+<script is:inline>
+    document.addEventListener('DOMContentLoaded', function() {
+        var bottomNavItems = document.querySelectorAll('.bottom-nav .nav-item[data-target]');
+        var panelLinks = document.querySelectorAll('.panel-link[data-target]');
+        var sections = document.querySelectorAll('.panel-section');
+
+        // Sync bottom nav with panel nav
+        function updateActiveState(targetId) {
+            // Update bottom nav
+            bottomNavItems.forEach(function(item) {
+                if (item.getAttribute('data-target') === targetId) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Update sidebar nav
+            panelLinks.forEach(function(link) {
+                if (link.getAttribute('data-target') === targetId) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+
+            // Update sections
+            sections.forEach(function(section) {
+                if (section.id === targetId) {
+                    section.style.display = 'block';
+                    section.style.opacity = '0';
+                    setTimeout(function() { section.style.opacity = '1'; }, 50);
+                } else {
+                    section.style.display = 'none';
+                }
+            });
+        }
+
+        // Bottom nav click handler
+        bottomNavItems.forEach(function(item) {
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                var targetId = item.getAttribute('data-target');
+                if (targetId) {
+                    updateActiveState(targetId);
+                }
+            });
+        });
+
+        // Sidebar nav click handler (sync with bottom nav)
+        panelLinks.forEach(function(link) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                var targetId = link.getAttribute('data-target');
+                if (targetId) {
+                    updateActiveState(targetId);
+                }
+            });
+        });
+    });
+</script>

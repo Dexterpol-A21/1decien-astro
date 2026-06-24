@@ -1,0 +1,209 @@
+.journal-sidebar {
+    display: block;
+}
+
+.sidebar-sticky {
+    position: sticky;
+    top: 100px;
+    max-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-sticky h3 {
+    font-family: var(--font-titles);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #fff;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    flex-shrink: 0;
+}
+
+.sidebar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow-y: auto;
+    flex-grow: 1;
+    padding-right: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Custom Scrollbar */
+.sidebar-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 3px;
+}
+
+.sidebar-list::-webkit-scrollbar-thumb {
+    background: rgba(0, 216, 195, 0.3);
+    border-radius: 3px;
+    transition: background 0.3s ease;
+}
+
+.sidebar-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 216, 195, 0.5);
+}
+
+.sidebar-card {
+    display: block;
+    padding: 1rem;
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.sidebar-card:hover {
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(255,255,255,0.1);
+    transform: translateX(5px);
+}
+
+.sidebar-tag {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.sidebar-card h4 {
+    font-size: 0.95rem;
+    color: #fff;
+    margin: 0 0 0.5rem 0;
+    line-height: 1.4;
+}
+
+.sidebar-meta {
+    font-size: 0.75rem;
+    color: var(--color-text-gray);
+}
+
+.sidebar-cta {
+    flex-shrink: 0;
+    margin-top: 0;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, rgba(0, 216, 195, 0.1) 0%, rgba(0, 216, 195, 0.05) 100%);
+    border: 1px solid rgba(0, 216, 195, 0.2);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.sidebar-cta h4 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-cta p {
+    font-size: 0.9rem;
+    color: var(--color-text-gray);
+    margin-bottom: 1rem;
+}
+
+.sidebar-btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: var(--color-cyan);
+    color: #000;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.sidebar-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 216, 195, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .journal-sidebar {
+        margin-top: 3rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        overflow: hidden;
+    }
+
+    .sidebar-sticky {
+        position: static;
+        max-height: none;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .sidebar-sticky h3 {
+        padding-left: 5vw;
+        border-bottom: none;
+        margin-bottom: 0.5rem;
+    }
+
+    .sidebar-list {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 1rem;
+        padding: 0.5rem 5vw 1.5rem;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        margin-bottom: 0;
+    }
+    
+    .sidebar-list::-webkit-scrollbar {
+        height: 4px;
+        width: auto;
+    }
+
+    .sidebar-card {
+        min-width: 260px;
+        width: 260px;
+        scroll-snap-align: center;
+        background: rgba(255,255,255,0.03);
+    }
+
+    .sidebar-card:hover {
+        transform: none;
+    }
+
+    /* Compact CTA for Mobile */
+    .sidebar-cta {
+        margin: 0 5vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem 1.2rem;
+        text-align: left;
+        gap: 1rem;
+    }
+
+    .sidebar-cta h4 {
+        font-size: 0.95rem;
+        margin-bottom: 0.2rem;
+    }
+
+    .sidebar-cta p {
+        font-size: 0.75rem;
+        margin-bottom: 0;
+        opacity: 0.8;
+    }
+
+    .sidebar-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.75rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+}

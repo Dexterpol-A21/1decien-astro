@@ -1,0 +1,506 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const articleData = {
+    title: "¿RESIST Funciona? La Ciencia del Flujo y la Resistencia",
+    subtitle: "Análisis de cómo RESIST optimiza la oxigenación, el estrés y el rendimiento físico",
+    tag: "CIENCIA",
+    readTime: "6 min",
+    date: "Noviembre 2025",
+    color: "#4ADE80",
+    seoTitle: "¿RESIST Funciona? Flujo Sanguíneo y Resistencia | 1decien",
+    seoDescription: "Análisis de RESIST: L-Arginina, L-Citrulina, Maca y Shilajit. Cómo optimiza la oxigenación y el rendimiento físico. Evidencia científica."
+};
+
+const ingredients = [
+    {
+        name: "Matriz de Flujo (Arginina + Citrulina)",
+        dose: "Dosis Clínica",
+        what: "Precursores de Óxido Nítrico de doble fase.",
+        why: "La L-Citrulina actúa como un 'caballo de Troya', pasando el hígado y convirtiéndose en Arginina en los riñones. Esto mantiene los niveles de NO elevados durante más tiempo que la Arginina sola, combatiendo la fatiga física."
+    },
+    {
+        name: "Escudo Adaptógeno (Maca + Cúrcuma + Shilajit)",
+        dose: "Matriz Propietaria",
+        what: "Una mezcla potente de raíces y minerales ancestrales.",
+        why: "El estrés físico y mental libera cortisol, el enemigo de la testosterona. Maca: Vitalidad y libido. Cúrcuma: Soporte antiinflamatorio. Shilajit: Mineralización y energía celular."
+    },
+    {
+        name: "Energía Sostenida (Ginseng + Guaraná)",
+        dose: "Dosis Efectiva",
+        what: "Estimulantes naturales.",
+        why: "Para darte el empuje necesario en el día a día y en el entrenamiento, sin los nervios o taquicardia de los estimulantes sintéticos."
+    },
+    {
+        name: "Cimientos Hormonales (Zinc + Vitamina D)",
+        dose: "100% VRN",
+        what: "Micronutrientes esenciales.",
+        why: "Son cofactores indispensables para la producción natural de testosterona y la salud inmunológica."
+    }
+];
+
+const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "¿RESIST Funciona? La Ciencia del Flujo Sanguíneo y Resistencia",
+    "description": "Análisis científico de RESIST de 1decien: cómo la L-Arginina y L-Citrulina mejoran el flujo sanguíneo.",
+    "author": {
+        "@type": "Organization",
+        "name": "1decien"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "1decien"
+    },
+    "datePublished": "2024-12-01"
+};
+---
+
+<ArticleLayout {...articleData}>
+    <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+
+    <p class="lead">
+        <strong>El motor del rendimiento:</strong> La resistencia física y sexual depende fundamentalmente de dos cosas: flujo sanguíneo y adaptación al estrés. Si no llega suficiente oxígeno, te fatigas. Si el estrés te domina, te bloqueas. RESIST ataca ambos frentes.
+    </p>
+
+    <h2>La Mecánica del Óxido Nítrico</h2>
+
+    <p>
+        El Óxido Nítrico (NO) es la molécula que dice a tus arterias: "relájense y ábranse".
+    </p>
+
+    <div class="mechanism-visual">
+        <div class="mechanism-step">
+            <span class="step-number">1</span>
+            <div class="step-content">
+                <h4>Ingesta</h4>
+                <p>Consumes la matriz de L-Arginina y Citrulina.</p>
+            </div>
+        </div>
+        <div class="mechanism-step">
+            <span class="step-number">2</span>
+            <div class="step-content">
+                <h4>Conversión</h4>
+                <p>Tu cuerpo convierte estos aminoácidos en Óxido Nítrico.</p>
+            </div>
+        </div>
+        <div class="mechanism-step">
+            <span class="step-number">3</span>
+            <div class="step-content">
+                <h4>Resultado</h4>
+                <p>Vasodilatación óptima. Más sangre llega a donde se necesita (músculos y tejidos eréctiles) por más tiempo.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Desglose de la Fórmula (Los 3 Pilares)</h2>
+
+    <div class="ingredients-list">
+        {ingredients.map((ing, index) => (
+            <div class="ingredient-detail">
+                <div class="ingredient-number">{index + 1}</div>
+                <div class="ingredient-content">
+                    <div class="ingredient-header">
+                        <h3>{ing.name}</h3>
+                        <span class="dose-badge">{ing.dose}</span>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Qué es?</span>
+                        <p>{ing.what}</p>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Por qué está aquí?</span>
+                        <p>{ing.why}</p>
+                    </div>
+                </div>
+            </div>
+        ))}
+    </div>
+
+    <h2>Beneficios Más Allá de lo Sexual</h2>
+
+    <div class="benefits-grid">
+        <div class="benefit-card">
+            <span class="material-symbols-outlined">fitness_center</span>
+            <h4>Rendimiento Deportivo</h4>
+            <p>Menos fatiga muscular y mejor recuperación post-entreno gracias a la oxigenación y la Cúrcuma.</p>
+        </div>
+        <div class="benefit-card">
+            <span class="material-symbols-outlined">favorite</span>
+            <h4>Salud Cardiovascular</h4>
+            <p>Ayuda a mantener una circulación fluida y saludable.</p>
+        </div>
+        <div class="benefit-card">
+            <span class="material-symbols-outlined">bolt</span>
+            <h4>Vitalidad Diaria</h4>
+            <p>La combinación de Ginseng y Guaraná combate el cansancio crónico.</p>
+        </div>
+    </div>
+
+    <h2>¿Es 1decien Confiable?</h2>
+
+    <div class="trust-section">
+        <div class="trust-item">
+            <span class="material-symbols-outlined">science</span>
+            <div>
+                <h4>Fórmula de 12 Ingredientes</h4>
+                <p>No es solo un aminoácido. Es un complejo multivitaminico y adaptógeno completo.</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <span class="material-symbols-outlined">eco</span>
+            <div>
+                <h4>Ingredientes Naturales</h4>
+                <p>Sin fármacos, diseñado para uso diario seguro.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Conclusión</h2>
+
+    <p>
+        RESIST no es magia, es ingeniería biológica. Al combinar la vasodilatación con el control de estrés (adaptógenos), le das a tu cuerpo la capacidad física de durar más y rendir mejor, ya sea en el gimnasio o en la intimidad.
+    </p>
+
+    <div class="cta-box">
+        <h3>Potencia tu Flujo</h3>
+        <p>RESIST está disponible individual o como parte del Protocolo Completo.</p>
+        <div class="cta-buttons">
+            <a href="/comprar" class="cta-button primary">
+                Ver RESIST
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+</ArticleLayout>
+
+<style>
+    /* ===== ARTICLE SPECIFIC STYLES ===== */
+    
+    h2 {
+        font-family: var(--font-titles);
+        font-size: 1.8rem;
+        margin: 3rem 0 1.5rem;
+        color: var(--color-white);
+    }
+
+    p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: var(--color-text-gray);
+        margin-bottom: 1.5rem;
+    }
+
+    .lead {
+        font-size: 1.15rem;
+        color: var(--color-white);
+        background: rgba(74, 222, 128, 0.05);
+        border-left: 3px solid #4ADE80;
+        padding: 1.5rem;
+        border-radius: 0 12px 12px 0;
+        margin-bottom: 2.5rem;
+    }
+
+    strong {
+        color: var(--color-white);
+    }
+
+    /* Mechanism Visual */
+    .mechanism-visual {
+        margin: 2rem 0;
+        position: relative;
+        padding-left: 2rem;
+    }
+
+    .mechanism-visual::before {
+        content: '';
+        position: absolute;
+        left: 15px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: linear-gradient(180deg, #4ADE80, transparent);
+    }
+
+    .mechanism-step {
+        display: flex;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+        position: relative;
+    }
+
+    .step-number {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        background: #4ADE80;
+        color: #000;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.9rem;
+        position: relative;
+        z-index: 1;
+    }
+
+    .step-content h4 {
+        color: var(--color-white);
+        margin-bottom: 0.3rem;
+    }
+
+    .step-content p {
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    /* Blockquote */
+    blockquote {
+        background: rgba(74, 222, 128, 0.05);
+        border-left: 3px solid #4ADE80;
+        padding: 1.5rem 2rem;
+        margin: 2rem 0;
+        border-radius: 0 12px 12px 0;
+        font-size: 1.1rem;
+        font-style: italic;
+        color: var(--color-white);
+    }
+
+    /* Ingredients */
+    .ingredients-list {
+        margin: 2rem 0;
+    }
+
+    .ingredient-detail {
+        display: flex;
+        gap: 1.5rem;
+        padding: 2rem 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .ingredient-detail:last-child {
+        border-bottom: none;
+    }
+
+    .ingredient-number {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        background: rgba(74, 222, 128, 0.1);
+        border: 1px solid rgba(74, 222, 128, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #4ADE80;
+    }
+
+    .ingredient-content {
+        flex: 1;
+    }
+
+    .ingredient-header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .ingredient-header h3 {
+        font-size: 1.2rem;
+        color: var(--color-white);
+        margin: 0;
+    }
+
+    .dose-badge {
+        background: #4ADE80;
+        color: #000;
+        padding: 0.2rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    .ingredient-section {
+        margin-bottom: 1rem;
+    }
+
+    .section-label {
+        display: block;
+        font-size: 0.75rem;
+        color: #4ADE80;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.3rem;
+        font-weight: 600;
+    }
+
+    .ingredient-section p {
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    .ingredient-section.evidence {
+        background: rgba(255,255,255,0.02);
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .ingredient-section cite {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--color-text-gray);
+        font-style: italic;
+        margin-top: 0.5rem;
+        opacity: 0.7;
+    }
+
+    /* Benefits Grid */
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .benefit-card {
+        background: rgba(74, 222, 128, 0.05);
+        border: 1px solid rgba(74, 222, 128, 0.2);
+        border-radius: 12px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .benefit-card .material-symbols-outlined {
+        font-size: 2rem;
+        color: #4ADE80;
+        margin-bottom: 0.8rem;
+    }
+
+    .benefit-card h4 {
+        color: var(--color-white);
+        margin-bottom: 0.5rem;
+    }
+
+    .benefit-card p {
+        font-size: 0.9rem !important;
+        margin: 0 !important;
+    }
+
+    /* Trust Section */
+    .trust-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .trust-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(255,255,255,0.02);
+        border-radius: 12px;
+    }
+
+    .trust-item .material-symbols-outlined {
+        font-size: 2rem;
+        color: var(--color-cyan);
+        margin-bottom: 1rem;
+    }
+
+    .trust-item h4 {
+        color: var(--color-white);
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .trust-item p {
+        font-size: 0.85rem !important;
+        margin: 0 !important;
+    }
+
+    /* CTA Box */
+    .cta-box {
+        background: linear-gradient(135deg, rgba(74, 222, 128, 0.1) 0%, rgba(74, 222, 128, 0.02) 100%);
+        border: 1px solid rgba(74, 222, 128, 0.3);
+        border-radius: 16px;
+        padding: 2.5rem;
+        margin: 3rem 0;
+        text-align: center;
+    }
+
+    .cta-box h3 {
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .cta-box p {
+        font-size: 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .cta-button.primary {
+        background: #4ADE80;
+        color: #000;
+    }
+
+    .cta-button.primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(74, 222, 128, 0.3);
+    }
+
+    .cta-button.secondary {
+        background: transparent;
+        color: var(--color-white);
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .cta-button.secondary:hover {
+        border-color: var(--color-cyan);
+        color: var(--color-cyan);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .ingredient-detail {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .cta-box {
+            padding: 1.5rem;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+        }
+    }
+</style>

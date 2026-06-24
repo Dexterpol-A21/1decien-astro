@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Shop from '../components/Shop';
+import '../styles/global.css';
+---
+
+<Layout 
+    title="Tienda Oficial - FORCÉ, RESIST, CALM | 1decien"
+    description="Compra FORCÉ, RESIST y CALM en la tienda oficial. Paquetes desde $49.99/mes con protocolo de 6 semanas y comunidad incluida. Envío discreto."
+>
+    <main>
+        <Shop client:load />
+    </main>
+</Layout>

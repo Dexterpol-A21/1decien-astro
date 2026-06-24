@@ -1,0 +1,72 @@
+<!--
+  PLANTILLA: Notificación - Teléfono Cambiado
+  SUBJECT: Tu número de teléfono ha sido actualizado - 1decien
+  TIPO: Notificación de seguridad (solo informativa, sin acción)
+-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; padding: 0; background-color: #1d1d1b; font-family: Arial, Helvetica, sans-serif;">
+  <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #1d1d1b; padding: 40px 20px;">
+    <tr>
+      <td align="center">
+        <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 480px; background: linear-gradient(145deg, #2a2a28 0%, #232321 100%); border-radius: 20px; overflow: hidden; border: 1px solid #3a3a38;">
+          
+          <tr>
+            <td align="center" style="padding: 35px 40px 20px; background: linear-gradient(180deg, rgba(0,216,195,0.08) 0%, transparent 100%);">
+              <img src="https://1decien.com/Logo/Logo-horizontal_1.png" alt="1decien" style="height: 45px; width: auto; display: block;">
+            </td>
+          </tr>
+          
+          <tr>
+            <td style="padding: 15px 40px 35px;">
+              <h1 style="color: #ffffff; font-size: 22px; font-weight: bold; margin: 0 0 12px; text-align: center;">
+                Teléfono Actualizado
+              </h1>
+              <p style="color: #bcbcbc; font-size: 15px; line-height: 1.6; margin: 0; text-align: center;">
+                El número de teléfono asociado a tu cuenta 1decien ha sido cambiado exitosamente.
+              </p>
+            </td>
+          </tr>
+          
+          <tr>
+            <td style="padding: 0 40px 30px;">
+              <table width="100%" cellpadding="0" cellspacing="0" style="background-color: rgba(0,0,0,0.3); border-radius: 12px; padding: 20px;">
+                <tr>
+                  <td>
+                    <p style="color: #00d8c3; font-size: 13px; font-weight: bold; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px;">
+                      Detalles del cambio
+                    </p>
+                    <p style="color: #999999; font-size: 14px; margin: 0;">
+                      Fecha: {{ .SentAt }}<br>
+                      Nuevo teléfono: {{ .Phone }}
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <tr>
+            <td style="padding: 25px 40px; border-top: 1px solid #3a3a38; background-color: rgba(0,0,0,0.2);">
+              <p style="color: #e74c3c; font-size: 12px; line-height: 1.5; margin: 0 0 8px; text-align: center; font-weight: bold;">
+                ¿No reconoces esta actividad?
+              </p>
+              <p style="color: #666666; font-size: 12px; line-height: 1.5; margin: 0; text-align: center;">
+                Si no realizaste este cambio, contacta a nuestro equipo de soporte inmediatamente en <a href="mailto:soporte@1decien.com" style="color: #00d8c3; text-decoration: none;">soporte@1decien.com</a>
+              </p>
+              <p style="color: #555555; font-size: 11px; margin: 12px 0 0; text-align: center;">
+                © 2025 1decien. Todos los derechos reservados.
+              </p>
+            </td>
+          </tr>
+          
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

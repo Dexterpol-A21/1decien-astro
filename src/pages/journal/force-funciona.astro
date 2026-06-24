@@ -1,0 +1,612 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const articleData = {
+    title: "¿FORCE Funciona? Análisis Completo de Ingredientes y Evidencia Científica",
+    subtitle: "Todo lo que necesitas saber antes de probar FORCE de 1decien",
+    tag: "CIENCIA",
+    readTime: "7 min",
+    date: "Noviembre 2025",
+    color: "#EF4444",
+    seoTitle: "¿FORCÉ Funciona? Análisis de Ingredientes y Evidencia | 1decien",
+    seoDescription: "Análisis científico de FORCÉ: L-Arginina, Ginseng, Maca y más. Dosis, evidencia clínica y resultados reales. Información transparente."
+};
+
+const ingredients = [
+    {
+        name: "L-Arginina",
+        dose: "Concentración Optimizada",
+        what: "Precursor directo del óxido nítrico.",
+        why: "Mejora el flujo sanguíneo mediante vasodilatación, crucial para la firmeza física.",
+        evidence: "Estudios clínicos confirman su eficacia en la mejora de la función endotelial y el flujo sanguíneo sistémico.",
+        source: "Journal of Nutrition, 2016"
+    },
+    {
+        name: "Ginseng + Guaraná",
+        dose: "Matriz Energética",
+        what: "Estimulantes naturales de liberación sostenida.",
+        why: "Proporciona energía mental y física constante sin los 'picos y caídas' de la cafeína sintética.",
+        evidence: "Combinación sinérgica que mejora el estado de alerta y reduce la fatiga física y mental.",
+        source: "PLoS One, 2013 | Human Psychopharmacology, 2008"
+    },
+    {
+        name: "Doble Maca (Roja y Negra)",
+        dose: "Soporte Hormonal",
+        what: "Raíz andina concentrada.",
+        why: "Utilizada ancestralmente para aumentar la libido, la resistencia y el vigor masculino.",
+        evidence: "Mejora significativa del deseo sexual y bienestar general en ensayos controlados.",
+        source: "BMC Complementary and Alternative Medicine, 2010"
+    },
+    {
+        name: "Zinc + Vitamina D",
+        dose: "Cimientos Esenciales",
+        what: "Micronutrientes esenciales.",
+        why: "El pilar fundamental para la salud hormonal, la inmunidad y la producción natural de testosterona.",
+        evidence: "Niveles adecuados son críticos para mantener niveles saludables de testosterona libre.",
+        source: "Hormone and Metabolic Research, 2011"
+    }
+];
+
+const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "¿FORCE Funciona? Análisis Completo de Ingredientes y Evidencia Científica",
+    "description": "Análisis científico completo de FORCE de 1decien: ingredientes, dosis, evidencia clínica y resultados esperados.",
+    "author": {
+        "@type": "Organization",
+        "name": "1decien"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "1decien",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://1decien.com/Logo/Logo principal.svg"
+        }
+    },
+    "datePublished": "2024-12-01",
+    "dateModified": "2024-12-01"
+};
+---
+
+<ArticleLayout {...articleData}>
+    <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+
+    <p class="lead">
+        <strong>La pregunta corta:</strong> Sí, FORCE funciona, pero no como una "pastilla mágica". Funciona como un optimizador de las condiciones que tu cuerpo necesita para rendir mejor. Aquí te explicamos exactamente cómo y por qué.
+    </p>
+
+    <h2>¿Qué es FORCE exactamente?</h2>
+
+    <p>
+        FORCE es una fórmula de <strong>5 ingredientes activos</strong> diseñada para optimizar tres sistemas clave del rendimiento masculino:
+    </p>
+
+    <div class="systems-grid">
+        <div class="system-card">
+            <span class="material-symbols-outlined">water_drop</span>
+            <h4>Sistema Circulatorio</h4>
+            <p>Mejora del flujo sanguíneo mediante vasodilatación natural (óxido nítrico)</p>
+        </div>
+        <div class="system-card">
+            <span class="material-symbols-outlined">bolt</span>
+            <h4>Sistema Hormonal</h4>
+            <p>Optimización de la sensibilidad a andrógenos y cofactores de testosterona</p>
+        </div>
+        <div class="system-card">
+            <span class="material-symbols-outlined">local_fire_department</span>
+            <h4>Sistema Energético</h4>
+            <p>Soporte de función mitocondrial y producción de ATP</p>
+        </div>
+    </div>
+
+    <h2>Desglose de Ingredientes</h2>
+
+    <p>
+        A diferencia de muchos suplementos que esconden sus fórmulas detrás de "mezclas propietarias", aquí está exactamente qué contiene FORCE y por qué:
+    </p>
+
+    <div class="ingredients-list">
+        {ingredients.map((ing, index) => (
+            <div class="ingredient-detail">
+                <div class="ingredient-number">{index + 1}</div>
+                <div class="ingredient-content">
+                    <div class="ingredient-header">
+                        <h3>{ing.name}</h3>
+                        <span class="dose-badge">{ing.dose}</span>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Qué es?</span>
+                        <p>{ing.what}</p>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Por qué está aquí?</span>
+                        <p>{ing.why}</p>
+                    </div>
+                    
+                    <div class="ingredient-section evidence">
+                        <span class="section-label">Evidencia</span>
+                        <p>{ing.evidence}</p>
+                        <cite>{ing.source}</cite>
+                    </div>
+                </div>
+            </div>
+        ))}
+    </div>
+
+    <h2>¿Qué resultados puedo esperar?</h2>
+
+    <div class="results-grid">
+        <div class="result-card">
+            <div class="card-period">Semana 1-2</div>
+            <h4>Fase de Carga</h4>
+            <p>Los ingredientes comienzan a acumularse en tu sistema. Puedes notar ligera mejora en energía general. La L-Arginina empieza a optimizar el óxido nítrico.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 30%"></div>
+            </div>
+        </div>
+        <div class="result-card">
+            <div class="card-period">Semana 3-4</div>
+            <h4>Primeros Cambios Notables</h4>
+            <p>Mejora en la calidad de erecciones matutinas (indicador de salud vascular). Mayor sensación de vitalidad. La Maca comienza a mostrar efectos en libido.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 60%"></div>
+            </div>
+        </div>
+        <div class="result-card">
+            <div class="card-period">Semana 5-8</div>
+            <h4>Resultados Consolidados</h4>
+            <p>Efectos completos de todos los ingredientes. Mejora consistente en deseo, respuesta física y resistencia. Este es el punto donde la mayoría reporta cambios significativos.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 100%"></div>
+            </div>
+        </div>
+    </div>
+
+    <h2>¿Para quién NO es FORCE?</h2>
+
+    <div class="warning-box">
+        <span class="material-symbols-outlined">warning</span>
+        <div>
+            <h4>FORCE no es adecuado si:</h4>
+            <ul>
+                <li>Tomas medicamentos para la presión arterial (consulta médico primero)</li>
+                <li>Usas nitratos o inhibidores PDE5 (Viagra, Cialis)</li>
+                <li>Tienes condiciones cardíacas no controladas</li>
+                <li>Buscas resultados "instantáneos" (no es un medicamento de acción rápida)</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>¿Es 1decien Confiable?</h2>
+
+    <div class="trust-section">
+        <div class="trust-item">
+            <span class="material-symbols-outlined">workspace_premium</span>
+            <div>
+                <h4>Calidad Premium</h4>
+                <p>Ingredientes de origen natural seleccionados rigurosamente por su pureza y potencia.</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <span class="material-symbols-outlined">visibility</span>
+            <div>
+                <h4>Fórmula Transparente</h4>
+                <p>Sin "mezclas propietarias". Sabes exactamente qué tomas y en qué cantidad.</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <span class="material-symbols-outlined">replay</span>
+            <div>
+                <h4>Garantía de Devolución</h4>
+                <p>30 días para probar. Si no funciona para ti, te devolvemos el dinero.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Conclusión</h2>
+
+    <p>
+        FORCE no es una pastilla mágica. Es una herramienta científicamente formulada para optimizar las condiciones que tu cuerpo necesita para funcionar mejor. <strong>Funciona cuando se usa consistentemente</strong>, combinado con hábitos de vida razonables (sueño, ejercicio, alimentación).
+    </p>
+
+    <p>
+        Si buscas un "arreglo instantáneo", esto no es para ti. Si buscas <strong>mejorar tu baseline de forma sostenible</strong>, FORCE puede ser exactamente lo que necesitas.
+    </p>
+
+    <div class="cta-box">
+        <h3>¿Listo para probarlo?</h3>
+        <p>FORCE viene individual o como parte del Protocolo Completo. Elige lo que mejor se adapte a ti.</p>
+        <div class="cta-buttons">
+            <a href="/comprar" class="cta-button primary">
+                Ver FORCE
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+</ArticleLayout>
+
+<style>
+    /* ===== ARTICLE SPECIFIC STYLES ===== */
+    
+    h2 {
+        font-family: var(--font-titles);
+        font-size: 1.8rem;
+        margin: 3rem 0 1.5rem;
+        color: var(--color-white);
+    }
+
+    p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: var(--color-text-gray);
+        margin-bottom: 1.5rem;
+    }
+
+    .lead {
+        font-size: 1.15rem;
+        color: var(--color-white);
+        background: rgba(239, 68, 68, 0.05);
+        border-left: 3px solid #EF4444;
+        padding: 1.5rem;
+        border-radius: 0 12px 12px 0;
+        margin-bottom: 2.5rem;
+    }
+
+    strong {
+        color: var(--color-white);
+    }
+
+    /* Systems Grid */
+    .systems-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin: 2rem 0;
+    }
+
+    .system-card {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        border-radius: 12px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .system-card .material-symbols-outlined {
+        font-size: 2rem;
+        color: #EF4444;
+        margin-bottom: 0.8rem;
+    }
+
+    .system-card h4 {
+        font-size: 0.9rem;
+        color: var(--color-white);
+        margin-bottom: 0.5rem;
+    }
+
+    .system-card p {
+        font-size: 0.8rem !important;
+        margin: 0 !important;
+    }
+
+    /* Ingredients List */
+    .ingredients-list {
+        margin: 2rem 0;
+    }
+
+    .ingredient-detail {
+        display: flex;
+        gap: 1.5rem;
+        padding: 2rem 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .ingredient-detail:last-child {
+        border-bottom: none;
+    }
+
+    .ingredient-number {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        background: rgba(239, 68, 68, 0.1);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #EF4444;
+    }
+
+    .ingredient-content {
+        flex: 1;
+    }
+
+    .ingredient-header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .ingredient-header h3 {
+        font-size: 1.2rem;
+        color: var(--color-white);
+        margin: 0;
+    }
+
+    .dose-badge {
+        background: #EF4444;
+        color: #fff;
+        padding: 0.2rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    .ingredient-section {
+        margin-bottom: 1rem;
+    }
+
+    .section-label {
+        display: block;
+        font-size: 0.75rem;
+        color: #EF4444;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.3rem;
+        font-weight: 600;
+    }
+
+    .ingredient-section p {
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    .ingredient-section.evidence {
+        background: rgba(255,255,255,0.02);
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .ingredient-section cite {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--color-text-gray);
+        font-style: italic;
+        margin-top: 0.5rem;
+        opacity: 0.7;
+    }
+
+    /* Results Grid (Cards) */
+    .results-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .result-card {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        border-radius: 16px;
+        padding: 1.5rem;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .result-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(239, 68, 68, 0.3);
+        background: rgba(255,255,255,0.04);
+    }
+
+    .card-period {
+        display: inline-block;
+        background: rgba(239, 68, 68, 0.1);
+        color: #EF4444;
+        padding: 0.3rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        letter-spacing: 1px;
+        width: fit-content;
+    }
+
+    .result-card h4 {
+        color: var(--color-white);
+        font-size: 1.1rem;
+        margin-bottom: 0.8rem;
+        font-family: var(--font-titles);
+    }
+
+    .result-card p {
+        font-size: 0.9rem !important;
+        margin-bottom: 1.5rem !important;
+        color: var(--color-text-gray);
+        line-height: 1.6;
+        flex-grow: 1;
+    }
+
+    .card-progress {
+        height: 4px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 2px;
+        width: 100%;
+        margin-top: auto;
+    }
+
+    .progress-bar {
+        height: 100%;
+        background: #EF4444;
+        border-radius: 2px;
+        box-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+    }
+
+    /* Warning Box */
+    .warning-box {
+        display: flex;
+        gap: 1rem;
+        padding: 1.5rem;
+        background: rgba(239, 68, 68, 0.05);
+        border: 1px solid rgba(239, 68, 68, 0.2);
+        border-radius: 12px;
+        margin: 2rem 0;
+    }
+
+    .warning-box .material-symbols-outlined {
+        color: #EF4444;
+        font-size: 1.5rem;
+        margin-top: 0.1rem;
+    }
+
+    .warning-box h4 {
+        color: #EF4444;
+        margin-bottom: 0.8rem;
+    }
+
+    .warning-box ul {
+        margin: 0;
+        padding-left: 1.2rem;
+    }
+
+    .warning-box li {
+        font-size: 0.9rem;
+        color: var(--color-text-gray);
+        margin-bottom: 0.4rem;
+    }
+
+    /* Trust Section */
+    .trust-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .trust-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(255,255,255,0.02);
+        border-radius: 12px;
+    }
+
+    .trust-item .material-symbols-outlined {
+        font-size: 2rem;
+        color: var(--color-cyan);
+        margin-bottom: 1rem;
+    }
+
+    .trust-item h4 {
+        color: var(--color-white);
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .trust-item p {
+        font-size: 0.85rem !important;
+        margin: 0 !important;
+    }
+
+    /* CTA Box */
+    .cta-box {
+        background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(239, 68, 68, 0.02) 100%);
+        border: 1px solid rgba(239, 68, 68, 0.3);
+        border-radius: 16px;
+        padding: 2.5rem;
+        margin: 3rem 0;
+        text-align: center;
+    }
+
+    .cta-box h3 {
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .cta-box p {
+        font-size: 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .cta-button.primary {
+        background: #EF4444;
+        color: #fff;
+    }
+
+    .cta-button.primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(239, 68, 68, 0.3);
+    }
+
+    .cta-button.secondary {
+        background: transparent;
+        color: var(--color-white);
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .cta-button.secondary:hover {
+        border-color: var(--color-cyan);
+        color: var(--color-cyan);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .systems-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .trust-section {
+            grid-template-columns: 1fr;
+        }
+
+        .ingredient-detail {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .timeline-item {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .cta-box {
+            padding: 1.5rem;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+        }
+    }
+</style>

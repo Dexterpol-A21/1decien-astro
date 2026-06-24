@@ -1,0 +1,1085 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.jsx';
+import Footer from '../components/Footer.jsx';
+import BottomNav from '../components/BottomNav.astro';
+import SEO from '../components/SEO.astro';
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <SEO 
+        title="Sé del 1% que Alcanza su 100% | 1decien"
+        description="Suplementos científicamente formulados para el rendimiento masculino. FORCÉ, RESIST y CALM: domina tu biología con ciencia. Protocolo de 6 semanas incluido."
+    />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header / Top Navbar -->
+        <Header client:load />
+
+        <!-- Master Bottle Effect Structure (Moved out of Hero for Stacking Context) -->
+        <div id="bottleContainer" class="fixed-bottle-container">
+            <div class="bottle-group">
+                <!-- Left Bottle (Green Hover) -->
+                <div class="float-wrapper delay-1">
+                    <img class="bottle-img bottle-left" src="/img/resistCut.PNG" alt="Paquete Resist">
+                </div>
+                <!-- Center Bottle (Cyan Hover) -->
+                <div class="float-wrapper">
+                    <img class="bottle-img bottle-center" src="/img/calmCut.PNG" alt="Paquete Total">
+                </div>
+                <!-- Right Bottle (Orange Hover) -->
+                <div class="float-wrapper delay-2">
+                    <img class="bottle-img bottle-right" src="/img/forceCut.png" alt="Paquete Forcé">
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="hero">
+            <!-- Decorative Background Image removed -->
+            
+            <div class="hero-content">
+                <div class="mobile-logo-wrapper">
+                    <img src="/Logo/Logo principal.svg" alt="1decien Logo" />
+                </div>
+                <span class="hero-subtitle">Tu potencial, tu decisión</span>
+                <h1 class="hero-title">
+                    SÉ DEL 1% QUE ALCANZA <span class="highlight">SU 100%</span>
+                </h1>
+                <p class="hero-text">
+                    1decien fusiona la vanguardia científica y la naturaleza para optimizar tu salud masculina. Descubre el poder de una biología equilibrada.
+                </p>
+                
+                <!-- Spacer for visual balance -->
+                <div class="hero-spacer"></div>
+
+                <button class="btn btn-primary">Descubre tu Plan</button>
+            </div>
+
+            <!-- Trust Strip Section -->
+            <section class="trust-strip">
+                <div class="trust-container">
+                    <div class="trust-item" onclick="openModal('science')">
+                        <span class="material-symbols-outlined trust-icon">science</span>
+                        <div class="trust-text">
+                            <h3>Ciencia Clínica</h3>
+                            <p>Protocolos validados por médicos</p>
+                        </div>
+                    </div>
+                    <div class="trust-item" onclick="openModal('lock')">
+                        <span class="material-symbols-outlined trust-icon">lock</span>
+                        <div class="trust-text">
+                            <h3>Privacidad Total</h3>
+                            <p>Discreción Absoluta</p>
+                        </div>
+                    </div>
+                    <div class="trust-item" onclick="openModal('support')">
+                        <span class="material-symbols-outlined trust-icon">support_agent</span>
+                        <div class="trust-text">
+                            <h3>Soporte Continuo</h3>
+                            <p>Acompañamiento en tu proceso</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Strategy Section -->
+        <section class="strategy-section" id="productos">
+            <div class="container-padding">
+                <h2 class="section-title text-center">PERSONALIZA TU ESTRATEGIA</h2>
+                <div class="strategy-grid">
+                    <!-- Card 1: Control (Left Bottle - Green) - RESIST + CALM -->
+                    <div class="strategy-card glass" data-target="bottle-left">
+                        <div class="card-content">
+                            <div class="icon-wrapper">
+                                <span class="material-symbols-outlined">foundation</span>
+                            </div>
+                            <h3>EL CIMIENTO</h3>
+                            <div class="package-badge">PAQUETE CONTROL: RESIST + CALM</div>
+                            <p>El soporte físico para tu transformación mental. Circulación optimizada + claridad sin somnolencia. El mantenimiento diario.</p>
+                            <button class="btn-know-more" data-product="bottle-left">
+                                <span>Conocer más</span>
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                        <div class="card-bottle-space"></div>
+                    </div>
+
+                    <!-- Card 2: Total (Center Bottle - Blue) - FORCÉ + RESIST + CALM -->
+                    <div class="strategy-card glass" data-target="bottle-center">
+                        <div class="card-content">
+                            <div class="icon-wrapper">
+                                <span class="material-symbols-outlined">shield</span>
+                            </div>
+                            <h3>DOMINIO ABSOLUTO</h3>
+                            <div class="package-badge">PAQUETE TOTAL: FORCÉ + RESIST + CALM</div>
+                            <p>La solución integral. Turbo + Mantenimiento + Cerebro. Energía explosiva, circulación óptima y enfoque mental en un solo plan.</p>
+                            <button class="btn-know-more" data-product="bottle-center">
+                                <span>Conocer más</span>
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                        <div class="card-bottle-space"></div>
+                    </div>
+
+                    <!-- Card 3: Potencia (Right Bottle - Red) - FORCÉ + CALM -->
+                    <div class="strategy-card glass" data-target="bottle-right">
+                        <div class="card-content">
+                            <div class="icon-wrapper">
+                                <span class="material-symbols-outlined">bolt</span>
+                            </div>
+                            <h3>DESPIERTA AL GIGANTE</h3>
+                            <div class="package-badge">PAQUETE POTENCIA: FORCÉ + CALM</div>
+                            <p>El turbo para tu energía. Maca Roja + Negra para libido y vigor, con L-Teanina para mantener el control bajo presión.</p>
+                            <button class="btn-know-more" data-product="bottle-right">
+                                <span>Conocer más</span>
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                        <div class="card-bottle-space"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Therapy & Expert Section (New) -->
+        <section class="therapy-section">
+            <div class="therapy-container glass">
+                <div class="therapy-content">
+                    <div class="therapy-badge">INCLUIDO EN TODOS LOS PAQUETES</div>
+                    <h2>TERAPIA GUIADA DE 6 SEMANAS</h2>
+                    <p class="therapy-lead">No solo te damos las herramientas, te enseñamos a usarlas.</p>
+                    <p>
+                        Al adquirir cualquier paquete, desbloqueas acceso inmediato a nuestra plataforma exclusiva de acompañamiento. 
+                        Un programa diseñado por expertos en salud masculina, psicología y rendimiento físico.
+                    </p>
+                    <ul class="therapy-features">
+                        <li>
+                            <span class="material-symbols-outlined">check_circle</span>
+                            <span><strong>Semana 1-2:</strong> Desintoxicación y preparación mental.</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">check_circle</span>
+                            <span><strong>Semana 3-4:</strong> Técnicas de control y respiración activa.</span>
+                        </li>
+                        <li>
+                            <span class="material-symbols-outlined">check_circle</span>
+                            <span><strong>Semana 5-6:</strong> Consolidación del hábito y maestría.</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Conocer a los Expertos</a>
+                </div>
+                <div class="therapy-visual">
+                    <!-- Placeholder for App/Platform UI -->
+                    <img src="/img/suptemp.jpeg" alt="Plataforma Interactiva" class="therapy-img" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Grid Section (New) -->
+        <section class="benefits-section">
+            <h2 class="section-title text-center">RESULTADOS TANGIBLES</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card glass">
+                    <span class="material-symbols-outlined benefit-icon">psychology</span>
+                    <h3>Control Mental</h3>
+                    <p>Reduce la ansiedad de desempeño y recupera la confianza en tu capacidad natural.</p>
+                </div>
+                <div class="benefit-card glass">
+                    <span class="material-symbols-outlined benefit-icon">fitness_center</span>
+                    <h3>Potencia Física</h3>
+                    <p>Ingredientes clínicamente probados para mejorar el flujo sanguíneo y la resistencia.</p>
+                </div>
+                <div class="benefit-card glass">
+                    <span class="material-symbols-outlined benefit-icon">verified_user</span>
+                    <h3>Seguridad Total</h3>
+                    <p>Fórmulas 100% naturales, sin efectos secundarios ni dependencia a largo plazo.</p>
+                </div>
+                <div class="benefit-card glass">
+                    <span class="material-symbols-outlined benefit-icon">group</span>
+                    <h3>Comunidad Privada</h3>
+                    <p>Acceso a un grupo selecto de hombres comprometidos con su mejor versión.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section (New) -->
+        <section class="reviews-section">
+            <h2 class="section-title text-center">HISTORIAS REALES</h2>
+            <div class="reviews-container">
+                <div class="review-card glass">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Llevaba años buscando algo que no fuera una pastilla azul. El programa de 6 semanas cambió mi mentalidad por completo."</p>
+                    <p class="review-author">- Carlos M., 34 años</p>
+                    <div class="verified-badge">
+                        <span class="material-symbols-outlined">verified</span> Compra Verificada
+                    </div>
+                </div>
+                <div class="review-card glass">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"La combinación de Resist y Calm es increíble. Me siento en control sin perder sensibilidad. Mi pareja notó la diferencia en una semana."</p>
+                    <p class="review-author">- Alejandro R., 29 años</p>
+                    <div class="verified-badge">
+                        <span class="material-symbols-outlined">verified</span> Compra Verificada
+                    </div>
+                </div>
+                <div class="review-card glass">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"El soporte de la comunidad es lo que más valoro. Saber que no eres el único y tener expertos respondiendo dudas es impagable."</p>
+                    <p class="review-author">- Roberto D., 42 años</p>
+                    <div class="verified-badge">
+                        <span class="material-symbols-outlined">verified</span> Compra Verificada
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="faq-container">
+                <h2 class="section-title faq-title">Preguntas Frecuentes</h2>
+                
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿Cuál es la diferencia entre FORCÉ, RESIST y CALM?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p><strong>FORCÉ (El Turbo):</strong> Energía inmediata y potencia sexual. Maca Roja/Negra + L-Arginina para libido y vigor. Úsalo cuando necesites rendimiento explosivo.</p>
+                        <p><strong>RESIST (El Mantenimiento):</strong> Uso diario para mejorar circulación a largo plazo. Citrulina + Shilajit para resistencia y control del estrés.</p>
+                        <p><strong>CALM (El Cerebro):</strong> Reduce ansiedad y mejora el sueño con Ashwagandha KSM-66. Un buen descanso ayuda indirectamente a la erección.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿Cómo debo tomar cada suplemento?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p><strong>FORCÉ:</strong> 1 cápsula en la mañana (energía diaria) | 2 cápsulas 45-60 min antes de actividad sexual | 2 cápsulas 30 min antes de entrenar.</p>
+                        <p><strong>RESIST:</strong> 1 cápsula al día como soporte base para circulación.</p>
+                        <p><strong>CALM:</strong> 1 cápsula en la mañana (enfoque mental) + 1 cápsula en la noche (recuperación profunda).</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿Los suplementos tienen efectos secundarios?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Nuestra fórmula es 100% natural y libre de contaminantes. Los ingredientes como Ashwagandha KSM-66 y Rhodiola son adaptógenos de grado farmacéutico, diseñados para ser seguros sin efectos secundarios nocivos ni dependencia. CALM no es un sedante, proporciona "la calma del arquitecto, no del durmiente" - relajación alerta sin somnolencia.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿Cuánto tiempo tarda en hacer efecto?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p><strong>FORCÉ:</strong> Efecto energético notable desde la primera toma (especialmente con 2 cápsulas pre-actividad).</p>
+                        <p><strong>RESIST y CALM:</strong> Los adaptógenos trabajan de forma acumulativa. Mejoras notables en 2 semanas, resultados óptimos al completar el ciclo de 6 semanas con la terapia guiada incluida.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿Qué incluye la terapia de 6 semanas?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Al adquirir cualquier paquete, desbloqueas acceso a nuestra plataforma exclusiva diseñada por expertos en salud masculina:</p>
+                        <p><strong>Semana 1-2:</strong> Desintoxicación y preparación mental.</p>
+                        <p><strong>Semana 3-4:</strong> Técnicas de control y respiración activa.</p>
+                        <p><strong>Semana 5-6:</strong> Consolidación del hábito y maestría.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary class="faq-question">
+                        ¿El envío es discreto?
+                        <span class="material-symbols-outlined faq-icon">expand_more</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Absolutamente. Entendemos la importancia de tu privacidad. Todos nuestros envíos se realizan en empaques genéricos sin logotipos ni descripciones del contenido. Nadie sabrá qué hay dentro excepto tú.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta-section">
+            <div class="final-cta-content">
+                <h2 class="final-cta-title">TU MOMENTO ES AHORA</h2>
+                <p class="final-cta-subtitle">Tu vida, tu control</p>
+                <div class="final-cta-bottle-space"></div>
+                <a href="/comprar" class="cta-button final-cta-button">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    COMPRAR AHORA
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <Footer />
+
+        <!-- Bottom Navigation (Mobile) -->
+        <BottomNav />
+
+        <!-- Modal -->
+        <div id="infoModal" class="modal-overlay" onclick="closeModal(event)">
+            <div class="modal-content glass">
+                <button class="close-btn" onclick="closeModal(event)">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+                <div class="modal-header">
+                    <div class="icon-wrapper-modal">
+                        <span id="modalIcon" class="material-symbols-outlined">science</span>
+                    </div>
+                    <h3 id="modalTitle">Título</h3>
+                </div>
+                <div class="modal-body">
+                    <p id="modalDescription">Descripción detallada...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Modal -->
+        <div id="productModal" class="modal-overlay product-modal-overlay" onclick="closeProductModal(event)">
+            <div class="modal-content glass product-modal-content">
+                <button class="close-btn" onclick="closeProductModal(event)">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+                
+                <div class="product-modal-grid">
+                    <div class="product-image-col">
+                        <div class="modal-bottle-wrapper">
+                            <img id="productImg" src="" alt="Producto" class="modal-bottle-img">
+                            <div class="modal-glow"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-info-col">
+                        <h4 id="productSubtitle" class="product-subtitle">SUBTITLE</h4>
+                        <h2 id="productTitle" class="product-title">TITLE</h2>
+                        <p id="productDescription" class="product-description">Description</p>
+                        
+                        <!-- Learn More Links -->
+                        <div id="learnMoreLinks" class="learn-more-links">
+                            <span class="learn-more-label">Conocer más:</span>
+                            <!-- Links will be inserted dynamically -->
+                        </div>
+                        
+                        <div class="product-price-row">
+                            <span id="productPrice" class="product-price">$0.00</span>
+                            <button class="btn btn-primary product-buy-btn">
+                                Comprar Ahora
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script is:inline>
+        const modalData = {
+            science: {
+                icon: 'science',
+                title: 'Ciencia Clínica',
+                description: 'Nuestros protocolos no son remedios caseros. Están fundamentados en la neurobiología y la fisiología moderna. Cada estrategia ha sido validada por especialistas en salud sexual masculina para garantizar resultados reales y seguros, sin efectos secundarios nocivos.'
+            },
+            lock: {
+                icon: 'lock',
+                title: 'Privacidad Total',
+                description: 'Entendemos el valor de tu discreción. Toda tu información está protegida con encriptación de alto nivel. Tus datos personales y médicos se manejan bajo estrictos protocolos de seguridad y confidencialidad. Tu proceso es tuyo y de nadie más.'
+            },
+            support: {
+                icon: 'support_agent',
+                title: 'Soporte Continuo',
+                description: 'El cambio real requiere constancia y a veces, guía. Tendrás acceso a nuestro equipo de soporte para resolver dudas sobre los ejercicios, el uso de suplementos o cualquier obstáculo que encuentres en tu camino hacia el control total.'
+            }
+        };
+
+        const productData = {
+            'bottle-left': {
+                title: 'RESISTENCIA SUPERIOR',
+                subtitle: 'PAQUETE CONTROL (RESIST + CALM)',
+                description: 'Optimiza el tiempo de respuesta y fortalece tu dominio. <strong>Incluye:</strong> <span style="color: #4ADE80; font-weight: 600;">RESIST</span> para el control físico y <span style="color: #22D3EE; font-weight: 600;">CALM</span> para la serenidad mental. <br/><br/>✓ Acceso al protocolo de 6 semanas en Skool<br/>✓ Comunidad privada de soporte<br/>✓ Envío discreto a tu puerta',
+                price: '$49.99 / mes',
+                img: '/img/resistCut.PNG',
+                secondaryImages: ['/img/calmCut.PNG'],
+                color: '#4ADE80',
+                learnMoreLinks: [
+                    { name: 'RESIST', url: '/journal/resist-funciona', color: '#4ADE80' },
+                    { name: 'CALM', url: '/journal/calm-funciona', color: '#22D3EE' }
+                ]
+            },
+            'bottle-center': {
+                title: 'EQUILIBRIO QUE FORTALECE',
+                subtitle: 'PAQUETE TOTAL (FORCÉ + RESIST + CALM)',
+                description: 'La solución integral para el dominio absoluto. <strong>Incluye la colección completa:</strong> <span style="color: #EF4444; font-weight: 600;">FORCÉ</span> para potencia, <span style="color: #4ADE80; font-weight: 600;">RESIST</span> para duración y <span style="color: #22D3EE; font-weight: 600;">CALM</span> para enfoque. <br/><br/>✓ Acceso al protocolo completo de 6 semanas<br/>✓ Comunidad privada + soporte prioritario<br/>✓ Envío express discreto incluido',
+                price: '$89.99 / mes',
+                img: '/img/calmCut.PNG',
+                secondaryImages: ['/img/resistCut.PNG', '/img/forceCut.png'],
+                color: '#22D3EE',
+                learnMoreLinks: [
+                    { name: 'FORCÉ', url: '/journal/force-funciona', color: '#EF4444' },
+                    { name: 'RESIST', url: '/journal/resist-funciona', color: '#4ADE80' },
+                    { name: 'CALM', url: '/journal/calm-funciona', color: '#22D3EE' }
+                ]
+            },
+            'bottle-right': {
+                title: 'POTENCIA SIN LÍMITES',
+                subtitle: 'PAQUETE POTENCIA (FORCÉ + CALM)',
+                description: 'Vitalidad explosiva y rendimiento físico inmediato. <strong>Incluye:</strong> <span style="color: #EF4444; font-weight: 600;">FORCÉ</span> para energía instantánea y <span style="color: #22D3EE; font-weight: 600;">CALM</span> para mantener el enfoque bajo presión. <br/><br/>✓ Acceso al protocolo de 6 semanas en Skool<br/>✓ Comunidad privada de soporte<br/>✓ Envío discreto a tu puerta',
+                price: '$59.99 / mes',
+                img: '/img/forceCut.png',
+                secondaryImages: ['/img/calmCut.PNG'],
+                color: '#EF4444',
+                learnMoreLinks: [
+                    { name: 'FORCÉ', url: '/journal/force-funciona', color: '#EF4444' },
+                    { name: 'CALM', url: '/journal/calm-funciona', color: '#22D3EE' }
+                ]
+            }
+        };
+
+        function openModal(type) {
+            const data = modalData[type];
+            if (!data) return;
+
+            document.getElementById('modalIcon').textContent = data.icon;
+            document.getElementById('modalTitle').textContent = data.title;
+            document.getElementById('modalDescription').textContent = data.description;
+            
+            const modal = document.getElementById('infoModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent scrolling
+        }
+
+        function closeModal(event) {
+            if (event.target.id === 'infoModal' || event.target.closest('.close-btn')) {
+                const modal = document.getElementById('infoModal');
+                modal.classList.remove('active');
+                document.body.style.overflow = ''; // Restore scrolling
+            }
+        }
+
+        function openProductModal(bottleId) {
+            console.log('Opening product modal for:', bottleId);
+            const data = productData[bottleId];
+            if (!data) {
+                console.error('No data found for:', bottleId);
+                return;
+            }
+
+            document.getElementById('productTitle').textContent = data.title;
+            document.getElementById('productSubtitle').textContent = data.subtitle;
+            document.getElementById('productDescription').innerHTML = data.description;
+            document.getElementById('productPrice').textContent = data.price;
+            
+            // Learn More Links
+            const linksContainer = document.getElementById('learnMoreLinks');
+            // Keep only the label, clear the rest
+            linksContainer.innerHTML = '<span class="learn-more-label">Conocer más:</span>';
+            if (data.learnMoreLinks) {
+                data.learnMoreLinks.forEach(link => {
+                    const a = document.createElement('a');
+                    a.href = link.url;
+                    a.className = 'learn-more-btn';
+                    a.textContent = link.name;
+                    a.style.borderColor = link.color;
+                    a.style.color = link.color;
+                    linksContainer.appendChild(a);
+                });
+            }
+            
+            // Image Handling
+            const wrapper = document.querySelector('.modal-bottle-wrapper');
+            wrapper.setAttribute('data-package', bottleId);
+            
+            // Clear existing content
+            wrapper.innerHTML = '';
+            
+            // Re-add Glow
+            const glow = document.createElement('div');
+            glow.className = 'modal-glow';
+            glow.style.background = `radial-gradient(circle, ${data.color} 0%, transparent 70%)`;
+            wrapper.appendChild(glow);
+            
+            // Add Main Image
+            const mainImg = document.createElement('img');
+            mainImg.src = data.img;
+            mainImg.className = 'modal-bottle-img main';
+            mainImg.alt = data.title;
+            wrapper.appendChild(mainImg);
+            
+            // Add Secondary Images
+            if (data.secondaryImages) {
+                data.secondaryImages.forEach((src, index) => {
+                    const secImg = document.createElement('img');
+                    secImg.src = src;
+                    secImg.className = `modal-bottle-img secondary secondary-${index + 1}`;
+                    secImg.alt = 'Producto incluido';
+                    wrapper.appendChild(secImg);
+                });
+            }
+            
+            const modal = document.getElementById('productModal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProductModal(event) {
+            if (event.target.id === 'productModal' || event.target.closest('.close-btn')) {
+                const modal = document.getElementById('productModal');
+                modal.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Add click listeners to bottles
+        document.addEventListener('DOMContentLoaded', () => {
+            // Bottle Click Listeners
+            const bottles = document.querySelectorAll('.bottle-img');
+            bottles.forEach(bottle => {
+                const handleInteraction = (e) => {
+                    // Prevent ghost clicks if touch fired
+                    if (e.type === 'touchstart') {
+                        e.preventDefault(); // Prevent mouse emulation
+                    }
+                    
+                    // Determine which bottle it is based on class
+                    let id = '';
+                    if (bottle.classList.contains('bottle-left')) id = 'bottle-left';
+                    else if (bottle.classList.contains('bottle-center')) id = 'bottle-center';
+                    else if (bottle.classList.contains('bottle-right')) id = 'bottle-right';
+                    
+                    if (id) openProductModal(id);
+                };
+
+                bottle.addEventListener('click', handleInteraction);
+                bottle.addEventListener('touchstart', handleInteraction, { passive: false });
+            });
+
+            // Card Click Listeners
+            const cards = document.querySelectorAll('.strategy-card');
+            cards.forEach(card => {
+                card.addEventListener('click', (e) => {
+                    // Don't open modal if clicking the "know more" button (it has its own handler)
+                    if (e.target.closest('.btn-know-more')) return;
+                    
+                    const target = card.getAttribute('data-target');
+                    if (target) openProductModal(target);
+                });
+            });
+
+            // "Know More" Button Click Listeners
+            const knowMoreBtns = document.querySelectorAll('.btn-know-more');
+            knowMoreBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation(); // Prevent card click
+                    const productId = btn.getAttribute('data-product');
+                    if (productId) openProductModal(productId);
+                });
+            });
+        });
+
+        // --- SCROLL EFFECT LOGIC ---
+        function updateBottleEffect() {
+            const scrollY = window.scrollY;
+            const bottleContainer = document.getElementById('bottleContainer');
+            const strategySection = document.querySelector('.strategy-section');
+            const isMobile = window.innerWidth <= 768;
+            
+            if (!bottleContainer) return;
+
+            // --- MOBILE LOGIC ---
+            if (isMobile) {
+                const bottles = {
+                    'bottle-left': document.querySelector('.bottle-left'),
+                    'bottle-center': document.querySelector('.bottle-center'),
+                    'bottle-right': document.querySelector('.bottle-right')
+                };
+                
+                // Use strategy-grid (the cards) instead of the whole section
+                const strategyGrid = document.querySelector('.strategy-grid');
+                
+                if (strategyGrid) {
+                    const rect = strategyGrid.getBoundingClientRect();
+                    const windowHeight = window.innerHeight;
+                    
+                    // Only activate when CARDS are in view - tighter range
+                    // Trigger later: when cards are higher up (scrolled more) to avoid covering title
+                    // Stay longer: wait until bottom of cards is near top of screen (0.2)
+                    const inStrategyCards = rect.top < windowHeight * 0.35 && rect.bottom > windowHeight * 0.2;
+                    
+                    // Check if we've scrolled PAST the cards (going down) - trigger later
+                    const pastStrategyCards = rect.bottom < windowHeight * 0.2;
+                    
+                    // Check if we're BEFORE the cards (going up from hero)
+                    const beforeStrategyCards = rect.top > windowHeight * 0.35;
+                    
+                    if (inStrategyCards) {
+                        // IN STRATEGY CARDS - bottles controlled by carousel
+                        bottleContainer.classList.add('in-strategy');
+                        bottleContainer.classList.remove('background-mode');
+                        bottleContainer.style.zIndex = '50';
+                        bottleContainer.style.opacity = '1';
+                        bottleContainer.style.filter = 'blur(0)';
+                        bottleContainer.style.pointerEvents = 'auto';
+                        
+                        // LOCK TO CARD (Absolute positioning)
+                        bottleContainer.style.position = 'absolute';
+                        // Calculate center of strategy grid relative to document
+                        // We use the grid's top + half height to center it vertically on the cards
+                        const absoluteTop = window.scrollY + rect.top + (rect.height / 2);
+                        bottleContainer.style.setProperty('top', `${absoluteTop}px`, 'important');
+
+                        // If no bottle is active, find the currently visible card in carousel
+                        const anyActive = Object.values(bottles).some(b => b && b.classList.contains('active'));
+                        if (!anyActive) {
+                            // Find which card has carousel-active class
+                            const activeCard = document.querySelector('.strategy-card.carousel-active');
+                            if (activeCard) {
+                                const targetId = activeCard.getAttribute('data-target');
+                                if (bottles[targetId]) {
+                                    bottles[targetId].classList.add('active');
+                                }
+                            } else if (bottles['bottle-center']) {
+                                // Fallback to center bottle if no card is active
+                                bottles['bottle-center'].classList.add('active');
+                            }
+                        }
+                    } else if (scrollY <= 100) {
+                        // AT TOP (Hero) - bottles visible in hero position
+                        bottleContainer.classList.remove('in-strategy');
+                        bottleContainer.classList.remove('background-mode');
+                        bottleContainer.classList.remove('final-cta-mode');
+                        bottleContainer.style.zIndex = '40';
+                        bottleContainer.style.opacity = '1';
+                        bottleContainer.style.filter = 'blur(0)';
+                        bottleContainer.style.pointerEvents = 'auto';
+                        
+                        // Reset Position (Absolute for Mobile Hero to prevent overlap)
+                        bottleContainer.style.position = 'absolute';
+                        bottleContainer.style.setProperty('top', '56vh', 'important');
+
+                        // Reset all bottles to hero state
+                        Object.values(bottles).forEach(b => {
+                            if (b) b.classList.remove('active');
+                        });
+                    } else {
+                        // Check if we're in the final CTA section
+                        const finalCtaSection = document.querySelector('.final-cta-section');
+                        let inFinalCta = false;
+                        let ctaLocked = false;
+                        
+                        if (finalCtaSection) {
+                            const ctaRect = finalCtaSection.getBoundingClientRect();
+                            // Trigger later: when section is higher up (scrolled more)
+                            // Removed bottom check so it stays active even when scrolling past (into footer)
+                            inFinalCta = ctaRect.top < windowHeight * 0.35;
+                            
+                            // Check for locking
+                            const ctaCenterY = ctaRect.top + ctaRect.height / 2;
+                            const viewportCenterY = windowHeight / 2;
+                            if (ctaCenterY <= viewportCenterY) {
+                                ctaLocked = true;
+                            }
+                        }
+                        
+                        if (inFinalCta) {
+                            // IN FINAL CTA - bottles come back to center with new rotations
+                            bottleContainer.classList.remove('in-strategy');
+                            bottleContainer.classList.remove('background-mode');
+                            bottleContainer.classList.add('final-cta-mode');
+                            bottleContainer.style.zIndex = '40';
+                            bottleContainer.style.opacity = '1';
+                            bottleContainer.style.filter = 'blur(0)';
+                            bottleContainer.style.pointerEvents = 'auto';
+                            
+                            if (ctaLocked) {
+                                bottleContainer.style.position = 'absolute';
+                                // Use bottle space for mobile locking too if possible, or fallback to section center
+                                const bottleSpace = finalCtaSection.querySelector('.final-cta-bottle-space');
+                                let absoluteTop;
+                                if (bottleSpace) {
+                                    const spaceRect = bottleSpace.getBoundingClientRect();
+                                    // Move up by 8vh on mobile to center better visually (responsive)
+                                    absoluteTop = window.scrollY + spaceRect.top + (spaceRect.height / 2) - (window.innerHeight * 0.08);
+                                } else {
+                                    absoluteTop = finalCtaSection.offsetTop + finalCtaSection.offsetHeight / 2 - (window.innerHeight * 0.08);
+                                }
+                                
+                                // Convert to REM to avoid PX (Responsive)
+                                const rootFontSize = parseFloat(getComputedStyle(document.documentElement).fontSize);
+                                const absoluteTopRem = absoluteTop / rootFontSize;
+                                
+                                bottleContainer.style.setProperty('top', `${absoluteTopRem}rem`, 'important');
+                                bottleContainer.style.transition = 'opacity 0.3s ease, filter 0.3s ease, transform 0.3s ease';
+                            } else {
+                                bottleContainer.style.position = 'fixed';
+                                bottleContainer.style.removeProperty('top');
+                                bottleContainer.style.transition = '';
+                            }
+
+                            // Reset active states
+                            Object.values(bottles).forEach(b => {
+                                if (b) b.classList.remove('active');
+                            });
+                        } else if (pastStrategyCards) {
+                            // PAST CARDS but not in final CTA - bottles go to background
+                            bottleContainer.classList.remove('in-strategy');
+                            bottleContainer.classList.remove('final-cta-mode');
+                            bottleContainer.classList.add('background-mode');
+                            bottleContainer.style.zIndex = '-1';
+                            bottleContainer.style.opacity = '0.25';
+                            bottleContainer.style.filter = 'blur(4px)';
+                            bottleContainer.style.pointerEvents = 'none';
+                            
+                            // Reset Position
+                            bottleContainer.style.position = 'fixed';
+                            bottleContainer.style.removeProperty('top');
+
+                            // Reset all bottles so they show in hero positions (together)
+                            Object.values(bottles).forEach(b => {
+                                if (b) b.classList.remove('active');
+                            });
+                        } else if (beforeStrategyCards) {
+                            // BEFORE CARDS (scrolling up towards them) - keep bottle state for sync
+                            bottleContainer.classList.remove('in-strategy');
+                            bottleContainer.classList.remove('final-cta-mode');
+                            bottleContainer.classList.add('background-mode');
+                            bottleContainer.style.zIndex = '-1';
+                            bottleContainer.style.opacity = '0.25';
+                            bottleContainer.style.filter = 'blur(4px)';
+                            bottleContainer.style.pointerEvents = 'none';
+                            
+                            // Reset Position (Absolute to prevent overlap with Hero button)
+                            bottleContainer.style.position = 'absolute';
+                            bottleContainer.style.setProperty('top', '56vh', 'important');
+
+                            // DON'T reset bottles - keep the active state so it syncs when returning
+                        } else {
+                            // Fallback
+                            bottleContainer.classList.remove('in-strategy');
+                            bottleContainer.classList.remove('final-cta-mode');
+                            bottleContainer.classList.add('background-mode');
+                            bottleContainer.style.zIndex = '-1';
+                            bottleContainer.style.opacity = '0.25';
+                            bottleContainer.style.filter = 'blur(4px)';
+                            bottleContainer.style.pointerEvents = 'none';
+                            
+                            // Reset Position (Absolute to prevent overlap)
+                            bottleContainer.style.position = 'absolute';
+                            bottleContainer.style.setProperty('top', '56vh', 'important');
+                        }
+                    }
+                }
+
+                return; // Skip desktop logic on mobile
+            }
+
+            // --- DESKTOP LOGIC ---
+            // --- 1. Base Calculations (Hero / Default) ---
+            // Empieza en 1, baja hasta 0.4
+            let opacity = Math.max(0.4, 1 - (scrollY / 800));
+            // Blur aumenta
+            let blur = Math.min(3, scrollY / 200);
+            // Scale baja
+            let scale = Math.max(0.85, 1 - (scrollY / 1500));
+            
+            let targetTop = 72; // Default Top (Hero Position) - Bajado para no tapar texto
+            let pointerEvents = 'none';
+            let zIndex = '0';
+            let isStrategyMode = false;
+            let isHeroMode = false;
+
+            // Hero Interactivity (Top of page)
+            // Extended range to keep them clickable while fading out
+            if (scrollY < 400) {
+                pointerEvents = 'auto';
+                zIndex = '50'; // High Z-Index to ensure it's above everything in Hero
+                isHeroMode = true;
+                
+                // Keep them perfectly crisp at the very top
+                if (scrollY < 100) {
+                    opacity = 1;
+                    blur = 0;
+                }
+            }
+
+            // --- 2. Strategy Section Override ---
+            if (strategySection) {
+                const rect = strategySection.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                // Check if Strategy Section is roughly in view
+                if (rect.top < windowHeight && rect.bottom > 0) {
+                    const sectionCenter = rect.top + rect.height / 2;
+                    const viewportCenter = windowHeight / 2;
+                    const distance = Math.abs(sectionCenter - viewportCenter);
+                    
+                    // Si estamos cerca del centro de la sección de estrategia
+                    if (distance < windowHeight * 0.7) {
+                        // Reactivar visibilidad
+                        opacity = 1;
+                        blur = 0;
+                        
+                        // Mover las botellas hacia abajo (85%)
+                        targetTop = 85; 
+                        
+                        // Reactivar interacción
+                        pointerEvents = 'auto';
+                        zIndex = '10';
+                        
+                        // Activar modo "Asomados"
+                        isStrategyMode = true;
+                    }
+                }
+            }
+
+            // --- 2.5 Strategy Extra Section Override ---
+            const strategyExtra = document.querySelector('.strategy-extra');
+            if (strategyExtra) {
+                const extraRect = strategyExtra.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                // If we are in the extra section (between cards and final CTA)
+                if (extraRect.top < windowHeight && extraRect.bottom > 0) {
+                    // Keep bottles low (85%) to avoid jumping up
+                    targetTop = 85;
+                    opacity = 1;
+                    blur = 0;
+                    pointerEvents = 'auto';
+                    zIndex = '10';
+                }
+            }
+
+            // --- 2.6 FAQ Section Override ---
+            const faqSection = document.querySelector('.faq-section');
+            if (faqSection) {
+                const faqRect = faqSection.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                
+                // If we are in the FAQ section
+                if (faqRect.top < windowHeight && faqRect.bottom > 0) {
+                    // Keep bottles in background/sides so they don't cover text
+                    targetTop = 85;
+                    opacity = 0.2; // Faded
+                    blur = 4; // Blurred
+                    pointerEvents = 'none';
+                    zIndex = '-1'; // Behind text
+                }
+            }
+
+            // --- 3. Final CTA Section Override (Desktop) ---
+            const finalCtaSection = document.querySelector('.final-cta-section');
+            if (finalCtaSection) {
+                const ctaRect = finalCtaSection.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                const bottleSpace = finalCtaSection.querySelector('.final-cta-bottle-space');
+                
+                // Check if we are in the Final CTA area
+                // Trigger later: Wait until the section is further up (0.4 instead of 0.85)
+                if (ctaRect.top < windowHeight * 0.4 && ctaRect.bottom > 0) {
+                     opacity = 1;
+                     blur = 0;
+                     zIndex = '10'; // Ensure they are above background
+                     pointerEvents = 'auto';
+                     targetTop = 85; // Keep them low until lock
+                }
+            }
+
+            // Variables para el "Baile"
+            const spread = Math.min(50, scrollY / 10);
+            const rotate = Math.sin(scrollY / 150) * 8; 
+
+            // Aplicar estilos
+            bottleContainer.style.top = `${targetTop}%`;
+            bottleContainer.style.transform = `translate(-50%, -50%) scale(${scale})`;
+            bottleContainer.style.filter = `blur(${blur}px)`;
+            bottleContainer.style.opacity = opacity;
+            bottleContainer.style.pointerEvents = pointerEvents;
+            bottleContainer.style.zIndex = zIndex;
+            
+            // Toggle Strategy Mode Class
+            if (isStrategyMode) {
+                bottleContainer.classList.add('strategy-mode');
+            } else {
+                bottleContainer.classList.remove('strategy-mode');
+            }
+
+            // Toggle Hero Mode Class
+            if (isHeroMode) {
+                bottleContainer.classList.add('hero-mode');
+            } else {
+                bottleContainer.classList.remove('hero-mode');
+            }
+            
+            bottleContainer.style.setProperty('--bottle-spread', `${spread}%`);
+            bottleContainer.style.setProperty('--bottle-rotate', `${rotate}deg`);
+
+            // --- SCROLL LOCKING (Desktop) ---
+            if (finalCtaSection) {
+                const ctaRect = finalCtaSection.getBoundingClientRect();
+                const bottleSpace = finalCtaSection.querySelector('.final-cta-bottle-space');
+                
+                // We want to lock when the bottle space center hits the target top (85vh)
+                // This ensures a seamless transition between fixed (at 85%) and absolute (at space center)
+                let lockThreshold = window.innerHeight * 0.85;
+                let currentSpaceCenterY;
+
+                if (bottleSpace) {
+                    const spaceRect = bottleSpace.getBoundingClientRect();
+                    currentSpaceCenterY = spaceRect.top + spaceRect.height / 2;
+                } else {
+                    currentSpaceCenterY = ctaRect.top + ctaRect.height / 2;
+                }
+                
+                if (currentSpaceCenterY <= lockThreshold) {
+                    bottleContainer.style.position = 'absolute';
+                    
+                    let absoluteTop;
+                    if (bottleSpace) {
+                         const spaceRect = bottleSpace.getBoundingClientRect();
+                         absoluteTop = window.scrollY + spaceRect.top + (spaceRect.height / 2);
+                    } else {
+                         absoluteTop = finalCtaSection.offsetTop + finalCtaSection.offsetHeight / 2;
+                    }
+                    
+                    bottleContainer.style.top = `${absoluteTop}px`;
+                    // Disable top transition to prevent jump when switching modes
+                    bottleContainer.style.transition = 'opacity 0.5s ease, filter 0.5s ease, transform 0.5s ease';
+                } else {
+                    bottleContainer.style.position = 'fixed';
+                    // Re-enable top transition for smooth movement when unlocked
+                    bottleContainer.style.transition = 'opacity 0.5s ease, filter 0.5s ease, transform 0.5s ease, top 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)'; 
+                }
+            }
+        }
+
+        window.addEventListener('scroll', updateBottleEffect);
+        
+        // Run immediately to set initial state
+        updateBottleEffect();
+        
+        // --- HOVER SYNC LOGIC ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.strategy-card');
+            const bottles = {
+                'bottle-left': document.querySelector('.bottle-left'),
+                'bottle-center': document.querySelector('.bottle-center'),
+                'bottle-right': document.querySelector('.bottle-right')
+            };
+
+            // 1. Card Hover -> Bottle Active
+            cards.forEach(card => {
+                const targetId = card.getAttribute('data-target');
+                const targetBottle = bottles[targetId];
+
+                if (targetBottle) {
+                    card.addEventListener('mouseenter', () => {
+                        targetBottle.classList.add('active');
+                    });
+                    card.addEventListener('mouseleave', () => {
+                        targetBottle.classList.remove('active');
+                    });
+                }
+
+                // Add click listener for product modal
+                card.addEventListener('click', () => {
+                    if (targetId) openProductModal(targetId);
+                });
+            });
+
+            // 2. Bottle Hover -> Card Active
+            Object.entries(bottles).forEach(([id, bottle]) => {
+                if (!bottle) return;
+                
+                // Find card with matching data-target
+                const targetCard = document.querySelector(`.strategy-card[data-target="${id}"]`);
+                
+                if (targetCard) {
+                    bottle.addEventListener('mouseenter', () => {
+                        targetCard.classList.add('active');
+                    });
+                    bottle.addEventListener('mouseleave', () => {
+                        targetCard.classList.remove('active');
+                    });
+                }
+            });
+
+            // --- MOBILE CAROUSEL LOGIC ---
+            const grid = document.querySelector('.strategy-grid');
+            if (grid && window.innerWidth <= 768) {
+                // Scroll to center card (second card) on load - WITHOUT affecting page scroll
+                const centerCard = grid.querySelector('.strategy-card[data-target="bottle-center"]');
+                if (centerCard) {
+                    // Small delay to ensure layout is ready
+                    setTimeout(() => {
+                        // Calculate horizontal scroll position to center the card WITHIN the grid only
+                        const cardLeft = centerCard.offsetLeft;
+                        const cardWidth = centerCard.offsetWidth;
+                        const gridWidth = grid.offsetWidth;
+                        const scrollPosition = cardLeft - (gridWidth / 2) + (cardWidth / 2);
+                        
+                        // Only scroll the grid horizontally, NOT the page
+                        grid.scrollLeft = scrollPosition;
+                        centerCard.classList.add('carousel-active');
+                    }, 100);
+                }
+
+                const observerOptions = {
+                    root: grid,
+                    threshold: 0.6, // Trigger when 60% visible
+                    rootMargin: "0px -15% 0px -15%" // Narrow detection to center
+                };
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            // Remove active from all
+                            cards.forEach(c => c.classList.remove('carousel-active'));
+                            // Add to current
+                            entry.target.classList.add('carousel-active');
+                            
+                            // Sync Bottle
+                            const targetId = entry.target.getAttribute('data-target');
+                            const bottle = bottles[targetId];
+                            if (bottle) {
+                                Object.values(bottles).forEach(b => b.classList.remove('active'));
+                                bottle.classList.add('active');
+                            }
+                        }
+                    });
+                }, observerOptions);
+
+                cards.forEach(card => observer.observe(card));
+            }
+            // --- MOBILE PROFILE BUTTON ---
+            const mobileProfileBtn = document.getElementById('mobile-profile-btn');
+            if (mobileProfileBtn) {
+                mobileProfileBtn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    window.dispatchEvent(new CustomEvent('open-user-modal'));
+                });
+            }
+        });
+        
+        console.log("1decien Astro Loaded");
+    </script>
+</body>
+</html>

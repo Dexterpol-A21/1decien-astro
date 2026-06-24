@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.jsx';
+import Footer from '../components/Footer.jsx';
+import BottomNav from '../components/BottomNav.astro';
+import SEO from '../components/SEO.astro';
+
+const { title, description } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <SEO 
+        title={title || '1decien - Control Total, Sin Excusas'}
+        description={description || 'Suplementos científicamente formulados para el rendimiento masculino. FORCE, RESIST y CALM.'}
+    />
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <Header client:load />
+        <slot />
+        <Footer client:visible />
+        <BottomNav />
+    </div>
+</body>
+</html>

@@ -1,0 +1,772 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const articleData = {
+    title: "¿CALM Funciona? La Ciencia del Control de Estrés y Ansiedad Sexual",
+    subtitle: "Análisis científico de cómo CALM combate la ansiedad de rendimiento",
+    tag: "CIENCIA",
+    readTime: "7 min",
+    date: "Noviembre 2025",
+    color: "#3B82F6",
+    seoTitle: "¿CALM Funciona? Control de Estrés y Ansiedad | 1decien",
+    seoDescription: "Análisis de CALM: Ashwagandha KSM-66, L-Teanina y Rhodiola. Cómo los adaptógenos combaten la ansiedad de rendimiento. Evidencia clínica."
+};
+
+const ingredients = [
+    {
+        name: "Ashwagandha KSM-66®",
+        dose: "Dosis Clínica",
+        what: "Extracto patentado de raíz de Withania somnifera, el adaptógeno más estudiado del mundo",
+        why: "Reduce cortisol (hormona del estrés) hasta un 30%. El cortisol alto inhibe la respuesta sexual.",
+        evidence: "24+ estudios clínicos. KSM-66 es la forma más investigada, con extracción de solo raíz (más potente que hoja).",
+        source: "Journal of the International Society of Sports Nutrition, 2015"
+    },
+    {
+        name: "L-Teanina",
+        dose: "Matriz de Enfoque",
+        what: "Aminoácido encontrado principalmente en el té verde (Camellia sinensis)",
+        why: "Promueve ondas cerebrales alfa (estado de calma alerta). Reduce ansiedad sin sedación ni somnolencia.",
+        evidence: "Efectos notables en 30-60 minutos. Mejora el enfoque y reduce la 'mente acelerada' que sabotea el rendimiento.",
+        source: "Nutritional Neuroscience, 2008"
+    },
+    {
+        name: "Rhodiola Rosea",
+        dose: "Extracto Estandarizado",
+        what: "Planta adaptógena de climas fríos, usada por siglos en Rusia y Escandinavia",
+        why: "Aumenta resistencia al estrés físico y mental. Reduce fatiga relacionada con ansiedad crónica.",
+        evidence: "Mejora del rendimiento bajo estrés en múltiples estudios. Efectos antifatiga comprobados.",
+        source: "Planta Medica, 2012"
+    },
+    {
+        name: "Magnesio Bisglicinato",
+        dose: "Alta Absorción",
+        what: "Forma de magnesio unida a glicina para máxima absorción y efecto calmante",
+        why: "El magnesio regula GABA (neurotransmisor calmante). 75% de adultos son deficientes.",
+        evidence: "La deficiencia de magnesio se asocia directamente con ansiedad aumentada. La forma bisglicinato no causa problemas digestivos.",
+        source: "Nutrients, 2017"
+    },
+    {
+        name: "Vitamina D3",
+        dose: "Soporte Diario",
+        what: "Colecalciferol, la forma activa de vitamina D que tu cuerpo produce con el sol",
+        why: "Modula el sistema inmune y hormonal. Niveles bajos correlacionan con depresión y ansiedad.",
+        evidence: "70% de la población tiene niveles subóptimos. Suplementar mejora estado de ánimo y energía.",
+        source: "Journal of Internal Medicine, 2014"
+    }
+];
+
+const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "¿CALM Funciona? La Ciencia del Control de Estrés y Ansiedad Sexual",
+    "description": "Análisis científico de CALM de 1decien: cómo los adaptógenos combaten la ansiedad de rendimiento.",
+    "author": {
+        "@type": "Organization",
+        "name": "1decien"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "1decien"
+    },
+    "datePublished": "2024-12-01"
+};
+---
+
+<ArticleLayout {...articleData}>
+    <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
+
+    <p class="lead">
+        <strong>El problema real:</strong> La ansiedad de rendimiento no es un problema de erección. Es un problema de sistema nervioso. Tu cuerpo entra en "modo amenaza" y apaga todo lo que no es esencial para sobrevivir, incluyendo la respuesta sexual. CALM ataca ese problema desde la raíz.
+    </p>
+
+    <h2>La Biología de la Ansiedad Sexual</h2>
+
+    <p>
+        Cuando tu cerebro percibe una amenaza (real o imaginada), activa el sistema nervioso simpático. Esto dispara:
+    </p>
+
+    <div class="biology-grid">
+        <div class="biology-card negative">
+            <span class="material-symbols-outlined">trending_up</span>
+            <h4>Cortisol ↑</h4>
+            <p>Hormona del estrés que inhibe testosterona y reduce flujo sanguíneo a genitales</p>
+        </div>
+        <div class="biology-card negative">
+            <span class="material-symbols-outlined">speed</span>
+            <h4>Adrenalina ↑</h4>
+            <p>Prepara músculos para huir, no para el placer. Vasoconstricción generalizada.</p>
+        </div>
+        <div class="biology-card negative">
+            <span class="material-symbols-outlined">psychology</span>
+            <h4>Pensamiento Acelerado</h4>
+            <p>La mente entra en modo "análisis de amenazas", imposible estar presente.</p>
+        </div>
+    </div>
+
+    <blockquote>
+        "No puedes tener una erección y huir de un león al mismo tiempo. Tu cuerpo tiene que elegir, y la ansiedad le dice que elija sobrevivir."
+    </blockquote>
+
+    <h2>Cómo CALM Rompe el Ciclo</h2>
+
+    <p>
+        CALM no es un sedante. No te "apaga". Lo que hace es <strong>rebalancear tu sistema nervioso</strong> para que puedas responder apropiadamente en vez de estar en alerta constante.
+    </p>
+
+    <div class="mechanism-visual">
+        <div class="mechanism-step">
+            <span class="step-number">1</span>
+            <div class="step-content">
+                <h4>Reduce el Cortisol Base</h4>
+                <p>Ashwagandha baja tu nivel de cortisol "en reposo". Entras a situaciones con menos carga de estrés acumulado.</p>
+            </div>
+        </div>
+        <div class="mechanism-step">
+            <span class="step-number">2</span>
+            <div class="step-content">
+                <h4>Calma Sin Sedación</h4>
+                <p>L-Teanina promueve ondas alfa cerebrales: estado de calma alerta. Enfocado pero relajado.</p>
+            </div>
+        </div>
+        <div class="mechanism-step">
+            <span class="step-number">3</span>
+            <div class="step-content">
+                <h4>Aumenta Resiliencia</h4>
+                <p>Rhodiola y Magnesio mejoran tu capacidad de manejar estrés sin que te desborde.</p>
+            </div>
+        </div>
+        <div class="mechanism-step">
+            <span class="step-number">4</span>
+            <div class="step-content">
+                <h4>Restaura Balance Hormonal</h4>
+                <p>Con cortisol controlado, tu cuerpo puede producir testosterona normalmente.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Desglose de Ingredientes</h2>
+
+    <div class="ingredients-list">
+        {ingredients.map((ing, index) => (
+            <div class="ingredient-detail">
+                <div class="ingredient-number">{index + 1}</div>
+                <div class="ingredient-content">
+                    <div class="ingredient-header">
+                        <h3>{ing.name}</h3>
+                        <span class="dose-badge">{ing.dose}</span>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Qué es?</span>
+                        <p>{ing.what}</p>
+                    </div>
+                    
+                    <div class="ingredient-section">
+                        <span class="section-label">¿Por qué está aquí?</span>
+                        <p>{ing.why}</p>
+                    </div>
+                    
+                    <div class="ingredient-section evidence">
+                        <span class="section-label">Evidencia</span>
+                        <p>{ing.evidence}</p>
+                        <cite>{ing.source}</cite>
+                    </div>
+                </div>
+            </div>
+        ))}
+    </div>
+
+    <h2>¿Qué resultados puedo esperar?</h2>
+
+    <div class="results-grid">
+        <div class="result-card">
+            <div class="card-period">Día 1</div>
+            <h4>Efectos Agudos</h4>
+            <p>La L-Teanina actúa en 30-60 minutos. Puedes notar una sensación de calma mental el mismo día. Esto no es placebo, es el mecanismo de acción del aminoácido.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 25%"></div>
+            </div>
+        </div>
+        <div class="result-card">
+            <div class="card-period">Semana 1-2</div>
+            <h4>Acumulación</h4>
+            <p>Ashwagandha y Rhodiola comienzan a acumularse. Puedes notar mejor sueño y menos "mente acelerada" al acostarte.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 50%"></div>
+            </div>
+        </div>
+        <div class="result-card">
+            <div class="card-period">Semana 3-4</div>
+            <h4>Menos Cortisol</h4>
+            <p>Estudios muestran que Ashwagandha reduce cortisol significativamente a las 4 semanas. Te sientes menos "en guardia" todo el tiempo.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 75%"></div>
+            </div>
+        </div>
+        <div class="result-card">
+            <div class="card-period">Semana 6+</div>
+            <h4>Nuevo Baseline</h4>
+            <p>Tu sistema nervioso se ha recalibrado. La ansiedad anticipatoria disminuye porque tu cuerpo ya no está en alerta constante.</p>
+            <div class="card-progress">
+                <div class="progress-bar" style="width: 100%"></div>
+            </div>
+        </div>
+    </div>
+
+    <h2>CALM vs Ansiolíticos Farmacéuticos</h2>
+
+    <div class="comparison-table">
+        <div class="comparison-row header">
+            <span></span>
+            <span>CALM</span>
+            <span>Benzodiacepinas</span>
+        </div>
+        <div class="comparison-row">
+            <span>Mecanismo</span>
+            <span>Adaptógenos naturales</span>
+            <span>Potenciador GABA sintético</span>
+        </div>
+        <div class="comparison-row">
+            <span>Dependencia</span>
+            <span class="positive">No genera dependencia</span>
+            <span class="negative">Alta dependencia</span>
+        </div>
+        <div class="comparison-row">
+            <span>Sedación</span>
+            <span class="positive">Calma sin sedación</span>
+            <span class="negative">Sedación marcada</span>
+        </div>
+        <div class="comparison-row">
+            <span>Función sexual</span>
+            <span class="positive">Mejora indirectamente</span>
+            <span class="negative">Puede inhibirla</span>
+        </div>
+        <div class="comparison-row">
+            <span>Receta</span>
+            <span class="positive">No requiere</span>
+            <span>Requiere prescripción</span>
+        </div>
+    </div>
+
+    <div class="note-box">
+        <span class="material-symbols-outlined">info</span>
+        <p><strong>Nota importante:</strong> CALM no reemplaza tratamiento médico para ansiedad severa o trastornos diagnosticados. Si experimentas ansiedad que afecta significativamente tu vida diaria, consulta a un profesional de salud mental.</p>
+    </div>
+
+    <h2>¿Es 1decien Confiable?</h2>
+
+    <div class="trust-section">
+        <div class="trust-item">
+            <span class="material-symbols-outlined">workspace_premium</span>
+            <div>
+                <h4>Ashwagandha KSM-66® Certificada</h4>
+                <p>Usamos el extracto patentado más estudiado, no genéricos de dudosa calidad.</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <span class="material-symbols-outlined">science</span>
+            <div>
+                <h4>Dosis Clínicas</h4>
+                <p>Usamos la dosis exacta validada en estudios clínicos. No micro-dosis inefectivas.</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <span class="material-symbols-outlined">shield</span>
+            <div>
+                <h4>Sin Aditivos Cuestionables</h4>
+                <p>Sin colorantes artificiales, dióxido de titanio ni rellenos innecesarios.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>Conclusión</h2>
+
+    <p>
+        CALM funciona atacando el problema real: un sistema nervioso desregulado que interpreta situaciones sexuales como amenazas. No te "apaga" ni te seda. Te da las herramientas bioquímicas para que tu cuerpo deje de sabotearte.
+    </p>
+
+    <p>
+        <strong>¿Es para todos?</strong> No. Si tu ansiedad es situacional y leve, quizás no necesites suplementación. Pero si la ansiedad de rendimiento es un patrón constante que afecta tu vida sexual, CALM puede ser el soporte que tu sistema nervioso necesita.
+    </p>
+
+    <div class="cta-box">
+        <h3>Recupera el Control</h3>
+        <p>CALM está disponible individual o como parte del Protocolo Completo. Elige lo que mejor se adapte a ti.</p>
+        <div class="cta-buttons">
+            <a href="/comprar" class="cta-button primary">
+                Ver CALM
+                <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+</ArticleLayout>
+
+<style>
+    /* ===== ARTICLE SPECIFIC STYLES ===== */
+    
+    h2 {
+        font-family: var(--font-titles);
+        font-size: 1.8rem;
+        margin: 3rem 0 1.5rem;
+        color: var(--color-white);
+    }
+
+    p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: var(--color-text-gray);
+        margin-bottom: 1.5rem;
+    }
+
+    .lead {
+        font-size: 1.15rem;
+        color: var(--color-white);
+        background: rgba(59, 130, 246, 0.05);
+        border-left: 3px solid #3B82F6;
+        padding: 1.5rem;
+        border-radius: 0 12px 12px 0;
+        margin-bottom: 2.5rem;
+    }
+
+    strong {
+        color: var(--color-white);
+    }
+
+    /* Biology Grid */
+    .biology-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin: 2rem 0;
+    }
+
+    .biology-card {
+        background: rgba(59, 130, 246, 0.05);
+        border: 1px solid rgba(59, 130, 246, 0.2);
+        border-radius: 12px;
+        padding: 1.5rem;
+        text-align: center;
+    }
+
+    .biology-card .material-symbols-outlined {
+        font-size: 2rem;
+        color: #3B82F6;
+        margin-bottom: 0.8rem;
+    }
+
+    .biology-card h4 {
+        font-size: 0.9rem;
+        color: #3B82F6;
+        margin-bottom: 0.5rem;
+    }
+
+    .biology-card p {
+        font-size: 0.8rem !important;
+        margin: 0 !important;
+    }
+
+    /* Blockquote */
+    blockquote {
+        background: rgba(59, 130, 246, 0.05);
+        border-left: 3px solid #3B82F6;
+        padding: 1.5rem 2rem;
+        margin: 2rem 0;
+        border-radius: 0 12px 12px 0;
+        font-size: 1.1rem;
+        font-style: italic;
+        color: var(--color-white);
+    }
+
+    /* Mechanism Visual */
+    .mechanism-visual {
+        margin: 2rem 0;
+        position: relative;
+        padding-left: 2rem;
+    }
+
+    .mechanism-visual::before {
+        content: '';
+        position: absolute;
+        left: 15px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: linear-gradient(180deg, #3B82F6, transparent);
+    }
+
+    .mechanism-step {
+        display: flex;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+        position: relative;
+    }
+
+    .step-number {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        background: #3B82F6;
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.9rem;
+        position: relative;
+        z-index: 1;
+    }
+
+    .step-content h4 {
+        color: var(--color-white);
+        margin-bottom: 0.3rem;
+    }
+
+    .step-content p {
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    /* Ingredients (reuse from force) */
+    .ingredients-list {
+        margin: 2rem 0;
+    }
+
+    .ingredient-detail {
+        display: flex;
+        gap: 1.5rem;
+        padding: 2rem 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .ingredient-detail:last-child {
+        border-bottom: none;
+    }
+
+    .ingredient-number {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        background: rgba(59, 130, 246, 0.1);
+        border: 1px solid rgba(59, 130, 246, 0.3);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #3B82F6;
+    }
+
+    .ingredient-content {
+        flex: 1;
+    }
+
+    .ingredient-header {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .ingredient-header h3 {
+        font-size: 1.2rem;
+        color: var(--color-white);
+        margin: 0;
+    }
+
+    .dose-badge {
+        background: #3B82F6;
+        color: #fff;
+        padding: 0.2rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    .ingredient-section {
+        margin-bottom: 1rem;
+    }
+
+    .section-label {
+        display: block;
+        font-size: 0.75rem;
+        color: #3B82F6;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 0.3rem;
+        font-weight: 600;
+    }
+
+    .ingredient-section p {
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    .ingredient-section.evidence {
+        background: rgba(255,255,255,0.02);
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .ingredient-section cite {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--color-text-gray);
+        font-style: italic;
+        margin-top: 0.5rem;
+        opacity: 0.7;
+    }
+
+    /* Results Grid (Cards) - NEW for Calm */
+    .results-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .result-card {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        border-radius: 16px;
+        padding: 1.5rem;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .result-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(59, 130, 246, 0.3);
+        background: rgba(255,255,255,0.04);
+    }
+
+    .card-period {
+        display: inline-block;
+        background: rgba(59, 130, 246, 0.1);
+        color: #3B82F6;
+        padding: 0.3rem 0.8rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        letter-spacing: 1px;
+        width: fit-content;
+    }
+
+    .result-card h4 {
+        color: var(--color-white);
+        font-size: 1.1rem;
+        margin-bottom: 0.8rem;
+        font-family: var(--font-titles);
+    }
+
+    .result-card p {
+        font-size: 0.9rem !important;
+        margin-bottom: 1.5rem !important;
+        color: var(--color-text-gray);
+        line-height: 1.6;
+        flex-grow: 1;
+    }
+
+    .card-progress {
+        height: 4px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 2px;
+        width: 100%;
+        margin-top: auto;
+    }
+
+    .progress-bar {
+        height: 100%;
+        background: #3B82F6;
+        border-radius: 2px;
+        box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+    }
+
+    /* Comparison Table */
+    .comparison-table {
+        margin: 2rem 0;
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .comparison-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .comparison-row:last-child {
+        border-bottom: none;
+    }
+
+    .comparison-row.header {
+        background: rgba(255,255,255,0.05);
+    }
+
+    .comparison-row.header span {
+        font-weight: 700;
+        color: var(--color-white);
+    }
+
+    .comparison-row span {
+        padding: 1rem;
+        font-size: 0.9rem;
+        color: var(--color-text-gray);
+    }
+
+    .comparison-row span.positive {
+        color: #4ADE80;
+    }
+
+    .comparison-row span.negative {
+        color: #EF4444;
+    }
+
+    /* Note Box */
+    .note-box {
+        display: flex;
+        gap: 1rem;
+        padding: 1.5rem;
+        background: rgba(59, 130, 246, 0.05);
+        border: 1px solid rgba(59, 130, 246, 0.2);
+        border-radius: 12px;
+        margin: 2rem 0;
+    }
+
+    .note-box .material-symbols-outlined {
+        color: #3B82F6;
+        font-size: 1.5rem;
+        margin-top: 0.1rem;
+    }
+
+    .note-box p {
+        margin: 0 !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* Trust Section */
+    .trust-section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .trust-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+        background: rgba(255,255,255,0.02);
+        border-radius: 12px;
+    }
+
+    .trust-item .material-symbols-outlined {
+        font-size: 2rem;
+        color: var(--color-cyan);
+        margin-bottom: 1rem;
+    }
+
+    .trust-item h4 {
+        color: var(--color-white);
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .trust-item p {
+        font-size: 0.85rem !important;
+        margin: 0 !important;
+    }
+
+    /* CTA Box */
+    .cta-box {
+        background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0.02) 100%);
+        border: 1px solid rgba(59, 130, 246, 0.3);
+        border-radius: 16px;
+        padding: 2.5rem;
+        margin: 3rem 0;
+        text-align: center;
+    }
+
+    .cta-box h3 {
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .cta-box p {
+        font-size: 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .cta-button.primary {
+        background: #3B82F6;
+        color: #fff;
+    }
+
+    .cta-button.primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+    }
+
+    .cta-button.secondary {
+        background: transparent;
+        color: var(--color-white);
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .cta-button.secondary:hover {
+        border-color: var(--color-cyan);
+        color: var(--color-cyan);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .biology-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .trust-section {
+            grid-template-columns: 1fr;
+        }
+
+        .ingredient-detail {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .cta-box {
+            padding: 1.5rem;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+        }
+    }
+</style>

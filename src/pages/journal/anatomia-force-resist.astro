@@ -1,0 +1,926 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const articleData = {
+    title: "Anatomía de FORCE y RESIST: Qué estás metiendo en tu cuerpo y por qué funciona",
+    subtitle: "Desglose completo de cada ingrediente y la ciencia detrás de su efectividad",
+    tag: "CIENCIA",
+    readTime: "8 min",
+    date: "Agosto 2025",
+    color: "#EF4444",
+    seoTitle: "Anatomía de FORCÉ y RESIST - Ingredientes Detallados | 1decien",
+    seoDescription: "Cada ingrediente de FORCÉ y RESIST: dosis exactas, función y respaldo científico. Transparencia total sobre qué entra en tu cuerpo."
+};
+
+const forceIngredients = [
+    {
+        name: "L-Citrulina",
+        dose: "Matriz de Flujo",
+        function: "Precursor del óxido nítrico",
+        benefit: "Mejora el flujo sanguíneo hasta un 30%. Más efectiva que la L-Arginina porque no se degrada en el intestino.",
+        studies: "10+ estudios clínicos"
+    },
+    {
+        name: "Extracto de Raíz de Maca",
+        dose: "Complejo Andino",
+        function: "Adaptógeno hormonal",
+        benefit: "Aumenta la libido y el deseo sexual. Mejora la calidad del esperma y los niveles de energía.",
+        studies: "Usado por 3000+ años en Perú"
+    },
+    {
+        name: "Tribulus Terrestris",
+        dose: "Extracto Estandarizado",
+        function: "Modulador de testosterona",
+        benefit: "Aumenta los receptores de andrógenos. Mejora la sensibilidad a la testosterona existente.",
+        studies: "Estudios en atletas"
+    },
+    {
+        name: "Zinc Picolinato",
+        dose: "Soporte Mineral",
+        function: "Cofactor enzimático",
+        benefit: "Esencial para la producción de testosterona. La mayoría de hombres son deficientes.",
+        studies: "Respaldado por RDA"
+    }
+];
+
+const resistIngredients = [
+    {
+        name: "Ashwagandha KSM-66",
+        dose: "Dosis Clínica",
+        function: "Adaptógeno de cortisol",
+        benefit: "Reduce el cortisol hasta un 30%. Mejora la calidad del sueño y la recuperación.",
+        studies: "Extracto patentado, 24+ estudios"
+    },
+    {
+        name: "L-Teanina",
+        dose: "Matriz de Enfoque",
+        function: "Modulador de GABA",
+        benefit: "Calma sin sedación. Mejora el enfoque y reduce la ansiedad anticipatoria.",
+        studies: "Extraído del té verde"
+    },
+    {
+        name: "Rhodiola Rosea",
+        dose: "Extracto Adaptógeno",
+        function: "Antifatiga adaptógena",
+        benefit: "Aumenta la resistencia mental y física. Reduce la fatiga relacionada con el estrés.",
+        studies: "Usado en medicina rusa"
+    },
+    {
+        name: "Vitamina D3",
+        dose: "Soporte Estructural",
+        function: "Precursor hormonal",
+        benefit: "Esencial para la producción de testosterona. 70% de la población es deficiente.",
+        studies: "Deficiencia generalizada documentada"
+    }
+];
+---
+
+<ArticleLayout {...articleData}>
+    
+    <!-- Article Image -->
+    <section class="article-image-section">
+        <div class="article-image-placeholder">
+            <span class="material-symbols-outlined">image</span>
+            <p>Imagen: Cápsulas abiertas mostrando ingredientes naturales, estilo científico clean</p>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <article class="article-content">
+        <div class="container-padding">
+            
+            <p class="lead">
+                No queremos que confíes ciegamente. Queremos que <strong>entiendas exactamente qué entra en tu cuerpo</strong> y por qué cada ingrediente está ahí. Cero rellenos. Cero ingredientes mágicos sin ciencia. Solo compuestos con respaldo real.
+            </p>
+
+            <p>
+                Este artículo es tu guía completa. Cuando termines de leerlo, sabrás más sobre suplementación masculina que el 99% de los hombres, y podrás tomar decisiones informadas sobre tu salud.
+            </p>
+
+            <div class="transparency-box">
+                <span class="material-symbols-outlined">verified</span>
+                <div>
+                    <h4>Compromiso de Transparencia</h4>
+                    <p>Cada lote de 1decien incluye un código QR que te lleva al certificado de análisis de terceros. Sin secretos.</p>
+                </div>
+            </div>
+
+            <h2>FORCE: El Motor de Rendimiento</h2>
+
+            <p>
+                FORCE está diseñado para un objetivo específico: <strong>optimizar tu sistema circulatorio y hormonal para el rendimiento</strong>. Cada ingrediente trabaja en sinergia para mejorar el flujo sanguíneo, la energía y la respuesta física.
+            </p>
+
+            <div class="product-badge force">
+                <img src="/img/force-bottle.png" alt="FORCE" onerror="this.style.display='none'">
+                <div>
+                    <span class="badge-name">FORCE</span>
+                    <span class="badge-desc">Rendimiento físico optimizado</span>
+                </div>
+            </div>
+
+            <div class="ingredients-grid">
+                {forceIngredients.map((ing) => (
+                    <div class="ingredient-card force">
+                        <div class="ingredient-header">
+                            <h4>{ing.name}</h4>
+                            <span class="dose">{ing.dose}</span>
+                        </div>
+                        <span class="function">{ing.function}</span>
+                        <p>{ing.benefit}</p>
+                        <span class="studies">
+                            <span class="material-symbols-outlined">science</span>
+                            {ing.studies}
+                        </span>
+                    </div>
+                ))}
+            </div>
+
+            <div class="synergy-note">
+                <span class="material-symbols-outlined">sync</span>
+                <p><strong>Efecto sinérgico:</strong> La L-Citrulina mejora el flujo sanguíneo, la Maca aumenta el deseo, el Tribulus optimiza la sensibilidad hormonal, y el Zinc asegura que todo funcione correctamente. Juntos, son más efectivos que por separado.</p>
+            </div>
+
+            <h2>RESIST: El Escudo Anti-Estrés</h2>
+
+            <p>
+                RESIST ataca el problema desde otro ángulo: <strong>reducir el estrés y la ansiedad que sabotean tu rendimiento</strong>. El cortisol alto es el enemigo del rendimiento masculino. RESIST lo combate directamente.
+            </p>
+
+            <div class="product-badge resist">
+                <img src="/img/resist-bottle.png" alt="RESIST" onerror="this.style.display='none'">
+                <div>
+                    <span class="badge-name">RESIST</span>
+                    <span class="badge-desc">Control de estrés y ansiedad</span>
+                </div>
+            </div>
+
+            <div class="ingredients-grid">
+                {resistIngredients.map((ing) => (
+                    <div class="ingredient-card resist">
+                        <div class="ingredient-header">
+                            <h4>{ing.name}</h4>
+                            <span class="dose">{ing.dose}</span>
+                        </div>
+                        <span class="function">{ing.function}</span>
+                        <p>{ing.benefit}</p>
+                        <span class="studies">
+                            <span class="material-symbols-outlined">science</span>
+                            {ing.studies}
+                        </span>
+                    </div>
+                ))}
+            </div>
+
+            <div class="synergy-note resist">
+                <span class="material-symbols-outlined">sync</span>
+                <p><strong>Efecto sinérgico:</strong> Ashwagandha baja el cortisol, L-Teanina calma sin sedar, Rhodiola aumenta la resistencia mental, y la Vitamina D3 optimiza las hormonas. El resultado: un sistema nervioso equilibrado que no te traiciona bajo presión.</p>
+            </div>
+
+            <h2>Por Qué Estas Dosis Específicas</h2>
+
+            <p>
+                Muchos suplementos usan "mezclas propietarias" para esconder que ponen dosis irrisorias de ingredientes caros. Nosotros mostramos todo porque <strong>cada dosis está respaldada por la investigación clínica</strong>.
+            </p>
+
+            <div class="dosage-comparison">
+                <div class="dosage-item bad">
+                    <span class="dosage-icon">❌</span>
+                    <div>
+                        <h4>Lo que hacen otros</h4>
+                        <p>"Mezcla propietaria 500mg" (que contiene 10 ingredientes = 50mg de cada uno. Inútil.)</p>
+                    </div>
+                </div>
+                <div class="dosage-item good">
+                    <span class="dosage-icon">✓</span>
+                    <div>
+                        <h4>Lo que hacemos nosotros</h4>
+                        <p>Dosis clínicas completas de cada ingrediente. Si un estudio usa una dosis clínica específica, nosotros usamos esa misma dosis.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Lo Que NO Incluimos (y Por Qué)</h2>
+
+            <p>
+                Es igual de importante lo que dejamos fuera:
+            </p>
+
+            <div class="excluded-list">
+                <div class="excluded-item">
+                    <span class="material-symbols-outlined">block</span>
+                    <div>
+                        <strong>Yohimbina</strong>
+                        <p>Puede causar ansiedad severa, taquicardia e interacciones peligrosas. No vale el riesgo.</p>
+                    </div>
+                </div>
+                <div class="excluded-item">
+                    <span class="material-symbols-outlined">block</span>
+                    <div>
+                        <strong>Hormonas sintéticas</strong>
+                        <p>Interferir con tu sistema hormonal natural requiere supervisión médica, no suplementos.</p>
+                    </div>
+                </div>
+                <div class="excluded-item">
+                    <span class="material-symbols-outlined">block</span>
+                    <div>
+                        <strong>Estimulantes fuertes</strong>
+                        <p>Cafeína en exceso, efedra, etc. Crean dependencia y empeoran la ansiedad a largo plazo.</p>
+                    </div>
+                </div>
+                <div class="excluded-item">
+                    <span class="material-symbols-outlined">block</span>
+                    <div>
+                        <strong>Rellenos innecesarios</strong>
+                        <p>Sin dióxido de titanio, sin colorantes artificiales, sin aditivos cuestionables.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Cómo Trabajan Juntos</h2>
+
+            <p>
+                FORCE y RESIST no son competidores, son complementos:
+            </p>
+
+            <div class="combo-visual">
+                <div class="combo-item force-side">
+                    <span class="combo-name">FORCE</span>
+                    <p>Optimiza la mecánica</p>
+                    <ul>
+                        <li>Flujo sanguíneo</li>
+                        <li>Energía celular</li>
+                        <li>Respuesta hormonal</li>
+                    </ul>
+                </div>
+                <div class="combo-plus">
+                    <span class="material-symbols-outlined">add</span>
+                </div>
+                <div class="combo-item resist-side">
+                    <span class="combo-name">RESIST</span>
+                    <p>Optimiza el control</p>
+                    <ul>
+                        <li>Reducción de cortisol</li>
+                        <li>Calma mental</li>
+                        <li>Resistencia al estrés</li>
+                    </ul>
+                </div>
+                <div class="combo-equals">
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </div>
+                <div class="combo-result">
+                    <span class="combo-name">RESULTADO</span>
+                    <p>Rendimiento completo: cuerpo preparado + mente tranquila = dominio total.</p>
+                </div>
+            </div>
+
+            <h2>Preguntas Frecuentes</h2>
+
+            <div class="faq-section">
+                <details class="faq-item">
+                    <summary>¿Puedo tomar FORCE y RESIST juntos?</summary>
+                    <p>Sí, están diseñados para complementarse. De hecho, el Paquete Completo los incluye juntos porque son más efectivos en combinación.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Interactúan con medicamentos?</summary>
+                    <p>Si tomas antidepresivos, anticoagulantes o medicamentos para la presión, consulta con tu médico primero. Los adaptógenos pueden potenciar algunos efectos.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Cuánto tarda en hacer efecto?</summary>
+                    <p>Algunos efectos son inmediatos (L-Teanina calma en 30-60 min), otros son acumulativos (Ashwagandha y Maca mejoran con el tiempo, pico a las 4-6 semanas).</p>
+                </details>
+                <details class="faq-item">
+                    <summary>¿Son seguros a largo plazo?</summary>
+                    <p>Todos los ingredientes tienen perfil de seguridad establecido para uso prolongado. No requieren ciclos ni descansos.</p>
+                </details>
+            </div>
+
+            <div class="cta-box">
+                <h3>Experimenta la Diferencia</h3>
+                <p>Ahora que conoces cada ingrediente, prueba el protocolo. Resultados o devolución.</p>
+                <a href="/comprar" class="cta-button">
+                    Ver Opciones de Compra
+                    <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+
+            <p class="final-note">
+                <strong>Transparencia no es marketing. Es respeto. Mereces saber exactamente qué entra en tu cuerpo.</strong>
+            </p>
+
+        </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container-padding">
+            <h3>Continúa Leyendo</h3>
+            <div class="related-grid">
+                <a href="/journal/hardware-vs-software" class="related-card glass">
+                    <span class="related-tag">FILOSOFÍA</span>
+                    <h4>Hardware vs. Software</h4>
+                    <span class="read-more">Leer artículo <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+                <a href="/journal/cuanto-tarda-hacer-efecto" class="related-card glass">
+                    <span class="related-tag">PROGRESO</span>
+                    <h4>¿Cuánto Tarda en Hacer Efecto?</h4>
+                    <span class="read-more">Leer artículo <span class="material-symbols-outlined">arrow_forward</span></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+</ArticleLayout>
+
+<style>
+    /* ===== ARTICLE PAGE STYLES ===== */
+    
+    /* Article Image */
+    .article-image-section {
+        padding: 0 5vw;
+        margin-bottom: 3rem;
+    }
+
+    .article-image-placeholder {
+        max-width: 900px;
+        margin: 0 auto;
+        aspect-ratio: 16/9;
+        background: rgba(255,255,255,0.02);
+        border: 1px dashed rgba(255,255,255,0.1);
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        color: var(--color-text-gray);
+    }
+
+    .article-image-placeholder .material-symbols-outlined {
+        font-size: 3rem;
+        opacity: 0.3;
+    }
+
+    .article-image-placeholder p {
+        font-size: 0.85rem;
+        opacity: 0.5;
+        text-align: center;
+        padding: 0 2rem;
+    }
+
+    /* Article Content */
+    .article-content {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .article-content h2 {
+        font-family: var(--font-titles);
+        font-size: 1.8rem;
+        margin: 3rem 0 1.5rem;
+        color: var(--color-white);
+    }
+
+    .article-content p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: var(--color-text-gray);
+        margin-bottom: 1.5rem;
+    }
+
+    .article-content .lead {
+        font-size: 1.25rem;
+        color: var(--color-white);
+        border-left: 3px solid var(--color-cyan);
+        padding-left: 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .article-content strong {
+        color: var(--color-white);
+    }
+
+    /* Transparency Box */
+    .transparency-box {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+        background: rgba(74, 222, 128, 0.1);
+        border: 1px solid rgba(74, 222, 128, 0.3);
+        border-radius: 16px;
+        margin: 2rem 0;
+    }
+
+    .transparency-box .material-symbols-outlined {
+        font-size: 2rem;
+        color: #4ADE80;
+    }
+
+    .transparency-box h4 {
+        color: #4ADE80;
+        margin-bottom: 0.3rem;
+    }
+
+    .transparency-box p {
+        margin: 0 !important;
+        font-size: 0.95rem !important;
+    }
+
+    /* Product Badge */
+    .product-badge {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1.5rem;
+        border-radius: 16px;
+        margin: 2rem 0;
+    }
+
+    .product-badge.force {
+        background: linear-gradient(135deg, rgba(74, 222, 128, 0.1) 0%, rgba(74, 222, 128, 0.02) 100%);
+        border: 1px solid rgba(74, 222, 128, 0.3);
+    }
+
+    .product-badge.resist {
+        background: linear-gradient(135deg, rgba(34, 211, 238, 0.1) 0%, rgba(34, 211, 238, 0.02) 100%);
+        border: 1px solid rgba(34, 211, 238, 0.3);
+    }
+
+    .product-badge img {
+        width: 60px;
+        height: auto;
+    }
+
+    .badge-name {
+        display: block;
+        font-weight: 700;
+        font-size: 1.2rem;
+        letter-spacing: 2px;
+    }
+
+    .force .badge-name {
+        color: #4ADE80;
+    }
+
+    .resist .badge-name {
+        color: #22D3EE;
+    }
+
+    .badge-desc {
+        font-size: 0.9rem;
+        color: var(--color-text-gray);
+    }
+
+    /* Ingredients Grid */
+    .ingredients-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .ingredient-card {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        border-radius: 16px;
+        padding: 1.5rem;
+    }
+
+    .ingredient-card.force {
+        border-top: 3px solid #4ADE80;
+    }
+
+    .ingredient-card.resist {
+        border-top: 3px solid #22D3EE;
+    }
+
+    .ingredient-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 0.5rem;
+    }
+
+    .ingredient-header h4 {
+        color: var(--color-white);
+        font-size: 1rem;
+    }
+
+    .dose {
+        background: rgba(255,255,255,0.1);
+        padding: 0.2rem 0.6rem;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 700;
+    }
+
+    .force .dose {
+        color: #4ADE80;
+        background: rgba(74, 222, 128, 0.1);
+    }
+
+    .resist .dose {
+        color: #22D3EE;
+        background: rgba(34, 211, 238, 0.1);
+    }
+
+    .function {
+        display: block;
+        font-size: 0.8rem;
+        color: var(--color-text-gray);
+        margin-bottom: 0.8rem;
+        font-style: italic;
+    }
+
+    .ingredient-card p {
+        font-size: 0.9rem !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .studies {
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+        font-size: 0.75rem;
+        color: var(--color-text-gray);
+    }
+
+    .studies .material-symbols-outlined {
+        font-size: 1rem;
+    }
+
+    /* Synergy Note */
+    .synergy-note {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+        background: rgba(74, 222, 128, 0.05);
+        border-left: 3px solid #4ADE80;
+        border-radius: 0 12px 12px 0;
+        margin: 2rem 0;
+    }
+
+    .synergy-note.resist {
+        background: rgba(34, 211, 238, 0.05);
+        border-left-color: #22D3EE;
+    }
+
+    .synergy-note .material-symbols-outlined {
+        font-size: 1.5rem;
+        color: #4ADE80;
+    }
+
+    .synergy-note.resist .material-symbols-outlined {
+        color: #22D3EE;
+    }
+
+    .synergy-note p {
+        margin: 0 !important;
+        font-size: 0.95rem !important;
+    }
+
+    /* Dosage Comparison */
+    .dosage-comparison {
+        margin: 2rem 0;
+    }
+
+    .dosage-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+    }
+
+    .dosage-item.bad {
+        background: rgba(239, 68, 68, 0.05);
+        border: 1px solid rgba(239, 68, 68, 0.2);
+    }
+
+    .dosage-item.good {
+        background: rgba(74, 222, 128, 0.05);
+        border: 1px solid rgba(74, 222, 128, 0.2);
+    }
+
+    .dosage-icon {
+        font-size: 1.5rem;
+    }
+
+    .dosage-item h4 {
+        color: var(--color-white);
+        margin-bottom: 0.3rem;
+    }
+
+    .dosage-item p {
+        margin: 0 !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* Excluded List */
+    .excluded-list {
+        margin: 2rem 0;
+    }
+
+    .excluded-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1rem;
+        background: rgba(239, 68, 68, 0.03);
+        border-radius: 12px;
+        margin-bottom: 0.8rem;
+    }
+
+    .excluded-item .material-symbols-outlined {
+        color: #EF4444;
+        font-size: 1.3rem;
+    }
+
+    .excluded-item strong {
+        display: block;
+        color: var(--color-white);
+        margin-bottom: 0.2rem;
+    }
+
+    .excluded-item p {
+        margin: 0 !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* Combo Visual */
+    .combo-visual {
+        display: flex;
+        align-items: stretch;
+        gap: 1rem;
+        margin: 2.5rem 0;
+        padding: 2rem;
+        background: rgba(255,255,255,0.02);
+        border-radius: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .combo-item {
+        padding: 1.5rem;
+        border-radius: 12px;
+        flex: 1;
+        min-width: 180px;
+    }
+
+    .force-side {
+        background: rgba(74, 222, 128, 0.1);
+        border: 1px solid rgba(74, 222, 128, 0.3);
+    }
+
+    .resist-side {
+        background: rgba(34, 211, 238, 0.1);
+        border: 1px solid rgba(34, 211, 238, 0.3);
+    }
+
+    .combo-name {
+        display: block;
+        font-weight: 700;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        margin-bottom: 0.3rem;
+    }
+
+    .force-side .combo-name {
+        color: #4ADE80;
+    }
+
+    .resist-side .combo-name {
+        color: #22D3EE;
+    }
+
+    .combo-item > p {
+        font-size: 0.85rem !important;
+        margin-bottom: 0.8rem !important;
+    }
+
+    .combo-item ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .combo-item li {
+        font-size: 0.85rem;
+        color: var(--color-text-gray);
+        margin-bottom: 0.3rem;
+    }
+
+    .combo-plus,
+    .combo-equals {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-text-gray);
+    }
+
+    .combo-plus .material-symbols-outlined,
+    .combo-equals .material-symbols-outlined {
+        font-size: 1.5rem;
+    }
+
+    .combo-result {
+        padding: 1.5rem;
+        border-radius: 12px;
+        background: rgba(0, 216, 195, 0.1);
+        border: 1px solid rgba(0, 216, 195, 0.3);
+        flex: 1;
+        min-width: 200px;
+    }
+
+    .combo-result .combo-name {
+        color: var(--color-cyan);
+    }
+
+    .combo-result p {
+        font-size: 0.85rem !important;
+        margin: 0 !important;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+        margin: 2rem 0;
+    }
+
+    .faq-item {
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        border-radius: 12px;
+        margin-bottom: 0.8rem;
+        overflow: hidden;
+    }
+
+    .faq-item summary {
+        padding: 1.2rem 1.5rem;
+        cursor: pointer;
+        font-weight: 600;
+        color: var(--color-white);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        list-style: none;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .faq-item summary::after {
+        content: '+';
+        font-size: 1.5rem;
+        color: var(--color-cyan);
+    }
+
+    .faq-item[open] summary::after {
+        content: '−';
+    }
+
+    .faq-item p {
+        padding: 0 1.5rem 1.2rem;
+        font-size: 0.95rem !important;
+        margin: 0 !important;
+    }
+
+    /* CTA Box */
+    .cta-box {
+        background: linear-gradient(135deg, rgba(0, 216, 195, 0.1) 0%, rgba(0, 216, 195, 0.05) 100%);
+        border: 1px solid rgba(0, 216, 195, 0.2);
+        border-radius: 16px;
+        padding: 2.5rem;
+        margin: 3rem 0;
+        text-align: center;
+    }
+
+    .cta-box h3 {
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .cta-box p {
+        font-size: 1rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: var(--color-cyan);
+        color: #000;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .cta-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(0, 216, 195, 0.3);
+    }
+
+    /* Final Note */
+    .final-note {
+        text-align: center;
+        font-size: 1.2rem !important;
+        color: var(--color-cyan) !important;
+        margin-top: 3rem !important;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    /* Related Articles */
+    .related-articles {
+        padding: 4rem 0;
+        background: rgba(0,0,0,0.3);
+        margin-top: 4rem;
+    }
+
+    .related-articles h3 {
+        font-family: var(--font-titles);
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    .related-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    .related-card {
+        padding: 1.5rem;
+        border-radius: 12px;
+        background: rgba(255,255,255,0.02);
+        border: 1px solid rgba(255,255,255,0.05);
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+    .related-card:hover {
+        border-color: var(--color-cyan);
+        transform: translateY(-3px);
+    }
+
+    .related-tag {
+        font-size: 0.7rem;
+        color: var(--color-cyan);
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
+
+    .related-card h4 {
+        color: var(--color-white);
+        font-size: 1rem;
+        margin: 0.8rem 0;
+        line-height: 1.4;
+    }
+
+    .read-more {
+        display: flex;
+        align-items: center;
+        gap: 0.3rem;
+        color: var(--color-text-gray);
+        font-size: 0.85rem;
+        transition: color 0.3s ease;
+    }
+
+    .related-card:hover .read-more {
+        color: var(--color-cyan);
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .article-content {
+            padding: 0 5vw;
+        }
+
+        .ingredients-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .combo-visual {
+            flex-direction: column;
+        }
+
+        .combo-plus,
+        .combo-equals {
+            transform: rotate(90deg);
+        }
+
+        .cta-box {
+            padding: 1.5rem;
+        }
+    }
+</style>
